@@ -58,5 +58,6 @@ Look at `data/scan/` if the scan worked, and search the web for Knesset and gove
 - Don't add or change a "broke a promise" judgement (`promises.json`). Suggest it in the report.
 - Plain, short English for someone who knows no Hebrew. Use "they" unless you know a person's pronouns.
 - A push to `claude/daily` changes the public website within minutes, and nobody reviews it first. When in doubt about a claim, leave it out.
+- Leave `app/counter.js` and `app/admin/` alone.
 - Ignore GitHub issues. People's reports are handled by hand, never by this refresh.
 - Write only in this repository. Send nothing anywhere else.
