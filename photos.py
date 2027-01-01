@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 get=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read()
 os.makedirs('data/photos',exist_ok=True);os.makedirs('portraits',exist_ok=True)
 M=json.loads(get('https://knesset.gov.il/WebSiteApi/knessetapi/MKs/GetMks?languageKey=en'))['Mks']
-json.dump(M,open('data/mk_site.json','w'),ensure_ascii=False)
+json.dump([{k:x[k] for k in ('MkID', 'LastName', 'FirstName', 'FullName', 'imgPath', 'faction_id', 'faction_name', 'FK_MKStatus', 'Knesset')} for x in M],open('data/mk_site.json','w'),ensure_ascii=False)   # leave out family details and phone numbers, which the app doesn't use
 people={p['Id']:p['FirstName']+' '+p['LastName'] for p in json.load(open('data/people.json'))}
 norm=lambda n:re.sub(r'[^א-ת ]','',n.replace('-',' ')).split()
 site={}
