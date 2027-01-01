@@ -8,9 +8,13 @@ setTimeout(async()=>{const bad=[];let n=0;const er=[];try{
 const ids=['news','bills','government','mks','promises','method','today','ahead',...Object.keys(C.topics).map(t=>'topic-'+t),...G.min.map(k=>'ministry-'+k.id),...T.votes.map(v=>'vote-'+v.id),...T.mks.map(x=>'mk-'+x.id),...C.bills.map(b=>'bill-'+b.id),...C.committees.map(c=>'committee-'+c.id),...BL.map(b=>b.href.slice(1))];
 const seen=new Set(ids),q=[...seen];
 while(q.length){const h=q.shift(),i=h.indexOf('-'),r=i<0?h:h.slice(0,i),id=i<0?'':h.slice(i+1);n++;try{const s=Object.hasOwn(P,r)&&P[r](id);if(!s){bad.push('missing page '+h);continue}
-m.innerHTML=s;if(DRAW[r]&&m.querySelector('#list,#rec'))DRAW[r]();const x=m.textContent;if(x.length<40||/undefined|NaN|\[object/.test(x))bad.push('odd text on '+h);if(!m.querySelector('footer'))bad.push('no footer on '+h);if(document.documentElement.scrollWidth>innerWidth+1)bad.push('too wide '+h)}catch(z){bad.push(h+': '+z.message)}
+m.innerHTML=s;if(DRAW[r]&&m.querySelector('#list,#rec'))DRAW[r]();finish(r,id);const x=m.textContent;if(x.length<40||/undefined|NaN|\[object/.test(x))bad.push('odd text on '+h);if(!m.querySelector('footer'))bad.push('no footer on '+h);if(document.documentElement.scrollWidth>innerWidth+1)bad.push('too wide '+h)}catch(z){bad.push(h+': '+z.message)}
 for(const a of m.querySelectorAll('a[href^="#"]')){const k=a.getAttribute('href').slice(1);if(!seen.has(k)){seen.add(k);q.push(k)}}}
 for(const f of C.feed)try{if(/undefined/.test(item(f,1)))bad.push('odd news: '+f.h)}catch(z){bad.push('news: '+f.h+': '+z.message)}
+// star one of everything and look at the Following window full, filtered and empty
+const keep=[...fol],all=[T.mks.find(x=>x.news.length).id,...C.bills.map(b=>'bill-'+b.id),...C.committees.map(c=>'committee-'+c.id),...G.min.map(k=>'ministry-'+k.id),...Object.keys(C.topics).map(t=>'topic-'+t),'story-'+sid(C.feed[0])];
+m.innerHTML=P.news();for(const k of ['',...all]){fol=new Set(all);fs.k=String(k);fs.n=999;drawF();const x=$('fw').textContent;if(x.length<60||/undefined|NaN|\[object/.test(x))bad.push('following window: '+k);if(!k&&$('fw').querySelectorAll('.fu').length<20)bad.push('following window has too little news');if(document.documentElement.scrollWidth>innerWidth+1)bad.push('following window too wide: '+k)}
+fs.ed=true;fs.k='';drawF();if($('fw').querySelectorAll('.x').length!=all.length)bad.push('following window: edit list is wrong');fol=new Set;fs.ed=false;drawF();if(!$('fw').querySelector('.sug button'))bad.push('following window: empty view is wrong');fol=new Set(keep);
 }catch(z){bad.push('test stopped: '+z.message)}
 document.body.innerHTML='<pre id="result"></pre>';document.getElementById('result').textContent=JSON.stringify({n,w:innerWidth,bad})});
 """
