@@ -1,0 +1,350 @@
+350|W|Legal aid for care patients
+351|P|Legal aid for victims of fraud and exploitation
+352|F|Widen access to surrogacy
+353|L|Fees collected by employers' organisations
+354|L|Union representation and individual rights
+355|L|Collective agreements when the employer changes
+356|O|Rights of adult athletes
+357|M|Maximum ticket price for sports events
+358|O|A fan representative in football club management
+359|L|Return surplus sick pay funds to employers and workers
+360|A|Ban enemy or Palestinian flags at state-funded bodies
+361|P|Ban incitement driven by hostility to a group
+362|P|Ban incitement to hostility against a group
+363|C|End the offence of insulting a public official
+364|C|End the offence of fraud and breach of trust
+365|F|Define racism in criminal law
+366|P|Define hate crime
+367|C|Protect whistleblowers in security matters
+368|P|Protect minors from sex crimes
+369|P|Self-defence for homes, businesses, farms and cars
+370|P|Make severe social shunning of a minor a crime
+371|P|Ban sexual relations between health workers and patients
+372|P|Tougher penalties for failing to report
+373|P|Tougher penalties for racist crimes
+374|F|Exceptions to the bigamy offence
+375|F|Widen the definition of racism
+376|F|Penalise defacing adverts that show women
+377|P|Exporting material treated as a drug abroad
+378|P|Ban denying medical care to an exploited person
+379|C|Limit judges' immunity from prosecution
+380|P|Crimes against older or dependent people
+381|P|Crimes against older or dependent people
+382|S|Incitement to rebellion and calls to refuse service
+383|C|Breach of trust offence
+384|P|Minimum sentence for illegal guns
+385|M|Exemption from interest on fines
+386|C|Read criminal law in the defendant's favour
+387|P|Ban the use of signal jammers
+388|P|Assaulting security and rescue workers
+389|P|Assaulting a bus driver
+390|P|Assaulting public bus drivers
+391|P|Treat assaults on lawyers like assaults on officials
+392|P|Assaulting journalists
+393|C|Non-profits must disclose anonymous donations
+394|M|End the cap on state spending
+395|M|Reduce late charges on fines
+396|C|Parliamentary oversight
+397|D|Tougher penalties for daycare offences
+398|D|Daycares must have a safe room
+399|D|Make safe rooms a condition for daycare licences
+400|M|Regulate dangerous toys
+401|M|Service plans without an insurer
+402|M|Limit commissions on pension sales
+403|M|Raise the limit on investment savings plans
+404|E|Funds must disclose environmental risk policy
+405|M|Withdraw small pension pots as a lump sum
+406|M|Lenders must disclose fees and interest
+407|H|Psychologists convicted of sex crimes
+408|F|Abortion law
+409|O|Close Army Radio
+410|R|Run public transport on Shabbat
+411|P|Administrative offences
+412|F|Recognise discrimination over gender identity or orientation
+413|F|Recognise discrimination over identity, orientation or belief
+414|C|Protect individual rights when benefits are removed
+415|H|Yearly checks on public defibrillators
+416|L|Link police and prison staff pay to army pay
+417|S|Index lone soldiers' payments to prices
+418|F|Institute for Israeli Sign Language
+419|C|State inquiry into October 7
+420|C|State inquiry into October 7 and the war
+421|H|An emergency room for Kiryat Shmona
+422|O|Enforce the dog DNA database
+423|S|A devil's advocate unit in intelligence
+424|T|An international airport in the Negev
+425|T|Rest stops on intercity roads
+426|R|The army's chief rabbi
+427|R|Director and budget of the Chief Rabbinate
+428|R|Who can run rabbinate exams
+429|R|More women in the body that elects chief rabbis
+430|A|Demolish attackers' homes
+431|C|Raise the threshold in local elections
+432|C|Shorter cooling-off period for council directors
+433|C|Pay for local councillors
+434|C|Pay for local councillors
+435|F|Encourage women to run for mayor
+436|S|Council tax help for lone soldiers
+437|M|Lower interest on council debts
+438|W|Compensation for firefighters and staff
+439|D|National authority for educational testing
+440|E|National animal protection authority
+441|O|Cancelling or suspending TV and radio licences
+442|D|Authority for early childhood
+443|V|Authority for people with combat trauma
+444|B|Define the Negev region
+445|B|New farming communities in the Negev
+446|R|Law of Return: conversions under Jewish law only
+447|R|Law of Return: rights of family members
+448|R|Law of Return: rights of a grandchild
+449|R|Law of Return: narrow who qualifies
+450|A|Restore pre-1948 land rights in the West Bank
+451|S|Equal pay for Israeli-born and foreign-born lone soldiers
+452|R|Religious conditions for military detainees
+453|S|Don't publish the identity of soldiers on duty
+454|C|Military prisoners' petitions
+455|D|Free higher education
+456|F|Changing the surname of a child whose parents live apart
+457|R|Religious pluralism at holy sites
+458|R|Chief Rabbinate advice on holy sites
+459|F|Make Arabic an official language
+460|L|Employment terms for home daycare workers
+461|L|Employment terms for home daycare workers
+462|V|Therapy for terror victims
+463|V|Host families for adult orphans
+464|V|Recognise victims of hate crimes
+465|V|Families of terror victims choose the burial plot
+466|V|Compensation for victims of hate attacks
+467|M|Act against monopolies and excessive prices
+468|M|Presume when a price is excessive
+469|B|Connect utilities without water company approval
+470|B|Speed up hotel building
+471|B|Make it easier to split apartments
+472|B|Less red tape to rebuild border communities
+473|E|Temporary structures on farmland
+474|R|Shabbat settings for water pumps
+475|E|Require solar panels on buildings
+476|F|Arab representation in planning bodies
+477|F|Arab representation on the national planning council
+478|F|Arab and ultra-Orthodox representation in planning bodies
+479|F|Women's representation in planning bodies
+480|E|Sell farm produce directly
+481|B|Transfer of building rights
+482|B|Power to delay demolition orders
+483|B|Splitting apartments (temporary rule)
+484|B|How long a building permit lasts
+485|F|Accessible public toilets for women
+486|B|Repeal the 2017 law on building violations
+487|S|Tie housing benefits to military service duties
+488|C|Dissolve the Knesset
+489|C|Rules for splitting a party
+490|D|Let parents see daycare footage without a court order
+491|O|Verify identity on social media
+492|P|Record sales of anonymous SIM cards
+493|O|Repeal the 2026 broadcasting law
+494|F|Equal culture funding for Arab society
+495|C|Let the Knesset set up inquiry commissions
+496|C|Let the Knesset set up inquiry commissions
+497|C|Inquiry into events before the war
+498|C|State inquiry into October 7
+499|E|Move animal rights to another Knesset committee
+500|B|Longer eligibility for public housing
+501|B|Public housing for single mothers who get child support
+502|F|Public housing for women who stayed in a shelter
+503|B|Realistic rent assistance
+504|B|Secure the rights of continuing public housing tenants
+505|H|Patients' rights: ban discrimination
+506|H|Patients' rights: treatment in reasonable time
+507|H|Share patient information to prevent harm
+508|H|Right to a second medical opinion
+509|H|Repeal amendment 13 to patients' rights
+510|D|Ban discrimination against students with disabilities
+511|D|Repeal amendment 12 to students' rights
+512|D|Repeal amendment 12 to students' rights
+513|D|Allowances for seriously ill students
+514|D|Allowances for Arab students' holidays
+515|D|Allowances for applicants whose first language isn't Hebrew
+516|D|Allowances for non-Jewish students
+517|D|Allowances for students after giving birth
+518|D|Rights of Israeli students abroad
+519|D|Academic advice in Arabic
+520|D|Fair representation in student unions
+521|D|Student housing
+522|D|Signs and notices in Arabic on campus
+523|D|Rights of Israeli students abroad
+524|W|Rights of blind people
+525|S|Rights for people who contribute to the state
+526|P|Train investigators of sex crimes and domestic violence
+527|P|Transfer of evidence kits
+528|P|Assault training for police and legal staff
+529|O|Copyright: using a photo you appear in
+530|O|Copyright: royalties
+531|F|Public tenders: encourage women in business
+532|S|Public tenders: prefer firms that employ reservists
+533|D|Public tenders: the education ministry
+534|M|Interest on bank guarantees in tenders
+535|S|Safe rooms for vulnerable people and border residents
+536|S|Safe rooms for vulnerable people near Gaza
+537|A|Publish the names of released security prisoners
+538|M|Voucher payments
+539|L|Remote working
+540|P|Seize profits from farm crime
+541|D|Climate education
+542|D|Free education for sick children outside hospital
+543|D|Special education in unrecognised schools
+544|D|Include special education pupils in youth movements
+545|D|Bar people convicted of terror, racism or treason from speaking in schools
+546|D|Ban hate and exclusion of women in state schools
+547|D|Compulsory Hebrew and Arabic
+548|D|Compulsory Arabic
+549|D|State ultra-Orthodox education
+550|D|Financial education in schools
+551|D|A council for general state education
+552|D|An advisory council for Arab education
+553|D|Funding for recognised unofficial schools
+554|D|Powers of the state-religious education council
+555|D|Cut school budgets over discrimination
+556|D|Activity plan for state-religious schools
+557|D|Compulsory financial education
+558|T|How public transport fares are worked out
+559|T|Decisions on disabled parking permits
+560|T|Permanent disabled parking permits
+561|T|Personal disabled parking permits
+562|C|MKs' visits to closed facilities
+563|C|Ethics committee and ministers' answers to the Knesset
+564|C|Let the ethics committee work without all members
+565|C|MKs' immunity over the events of October 7
+566|H|Mental health patients: choose the hospital
+567|H|Decent conditions in mental health wards
+568|W|Care for toddlers with disabilities
+569|L|A day off after a second-degree relative dies
+570|O|Democracy Day
+571|O|Cancer Awareness Day
+572|O|Peace Day and a regional peace centre
+573|O|Make Jerusalem Day a day off
+574|F|Day against violence against women
+575|O|Day against racism
+576|O|Day for the struggle of Soviet Jewry
+577|O|Day in memory of Eli Cohen
+578|O|State day for Israel's peace agreements
+579|O|State day for the San Remo conference
+580|E|Representation for environmental groups
+581|L|Ban strikes without notice
+582|A|Ban Palestinian Authority activity in Israel
+583|C|Basic law: immigration to Israel
+584|C|Let the Knesset override the courts
+585|B|Basic law: the right to housing
+586|C|Lower the voting age
+587|C|Right to stand for the Knesset
+588|C|Fewer votes needed to expel an MK
+589|C|Penalties for MKs who don't take the oath
+590|C|Oath of loyalty to the state and its symbols
+591|C|MKs' oath of office
+592|C|Loyalty declaration as a condition for voting
+593|F|Minimum share of each sex on Knesset lists
+594|C|Prime minister: term limits and unfitness
+595|C|Limit prime ministers to two terms in a row
+596|C|Limit a prime minister's time in office
+597|S|Require army service for the security cabinet
+598|C|Require an acting prime minister to be named
+599|C|Make legal advice to the government non-binding
+600|C|Who represents the government in court
+601|C|Senior civil service appointments
+602|C|When a prime minister is unfit to serve
+603|C|Maximum time as prime minister
+604|C|Maximum time as prime minister
+605|C|Limit who can petition the courts
+606|C|Limit what courts can review
+607|C|Limit state appeals in criminal cases
+608|C|Make-up of the Judicial Selection Committee
+609|C|Retrials in civil cases
+610|C|Committee approval for court rules
+611|C|State needs permission to appeal acquittals
+612|A|No right to petition for people paid for terror
+613|C|Undo the change to how judges are chosen
+614|C|Undo the change to how judges are chosen
+615|C|Basic law: rights in criminal proceedings
+616|C|Basic law: social rights
+617|C|Basic law: free expression and association
+618|C|Repeal the nation-state law
+619|C|Add equality to the nation-state law
+620|C|Add an equality clause to human dignity law
+621|C|Right to equality
+622|C|Add social rights to human dignity law
+623|C|Entrench human rights
+624|C|Basic law: entry, immigration and status
+625|C|Basic law: the Declaration of Independence
+626|M|Check what new laws cost councils
+627|A|No pardons for security prisoners serving life
+628|C|Who can run for president
+629|A|Basic law: the Golan Heights
+630|S|Basic law: reserve service
+631|F|Break the state budget down by gender
+632|T|Conditions for charging road tolls
+633|T|Toll roads
+634|A|Replace the term “unlawful combatants”
+635|A|Revoke citizenship of people living in Gaza
+636|A|End limits on land purchases in the West Bank
+637|P|No time limit on sex crime charges
+638|P|No time limit on sex crimes in the family
+639|A|Cancel the Oslo, Hebron and Wye agreements
+640|M|Cancel old debts of poorer councils
+641|H|Limit sales of cream-charger gas
+642|M|Cap receivers' fees
+643|L|Enforce safety on building sites
+644|L|Pay work grants automatically
+645|L|Lower the age for work grants
+646|L|Extra benefits with the work grant
+647|D|Teach Sephardi and Mizrahi heritage
+648|D|Teach North African Jewish heritage
+649|O|Recognition for the Yemenite children affair
+650|O|Commemorate Rabbi Abraham Isaac Kook
+651|O|Commemorate Rabbi Meir Mazuz
+652|O|Commemorate Rabbis Avraham Shapira and Mordechai Eliyahu
+653|O|Commemorate the victims of the Hebron massacre
+654|T|Cut car use and encourage public transport
+655|D|A university in Ashdod
+656|D|A college in Rahat
+657|A|Ban financial benefits for the Palestinian Authority
+658|A|Confiscate funds withheld from the Palestinian Authority
+659|A|Withhold money sent to Gaza
+660|A|Deduct traffic fines from Palestinian Authority funds
+661|A|Deduct car theft losses from Palestinian Authority funds
+662|F|Ultra-Orthodox representation in public bodies
+663|D|Education against racism
+664|F|Fair sharing of child support
+665|E|Recycle electric and hybrid car batteries
+666|V|Support families of security staff who died by suicide
+667|D|Knesset oversight of school fees
+668|D|Schools must report absences
+669|D|Free early childhood education
+670|D|Free education for toddlers and children
+671|D|Free education for toddlers
+672|D|Free education from age two
+673|D|State pays pupils' accident insurance
+674|D|School principals
+675|D|Cap primary school class sizes
+676|D|Limit how heavy school bags can be
+677|D|Social worker or psychologist in border schools
+678|D|Social worker or psychologist in schools
+679|D|Psychometric exam preparation for pupils
+680|D|Psychometric exam studies
+681|P|Fight police violence
+682|F|Define domestic violence
+683|F|Domestic violence officers in large workplaces
+684|F|Prevent economic abuse (temporary rule)
+685|F|Protection orders with electronic tags
+686|F|Prevent economic abuse in families
+687|F|Harassment law for freelancers, volunteers and gig workers
+688|F|Fire workers for sexual harassment
+689|P|Keep sex offenders out of universities
+690|D|Prevent social shunning in schools
+691|M|Investment aid for factories near the northern border
+692|M|Investment aid for packaging firms
+693|M|Which areas get top investment aid
+694|L|Encourage contracts with sheltered workshops
+695|B|Develop Kiryat Shmona and housing for locals
+696|V|Recovery and help for October 7 victims and families
+697|M|Payment proof before approving deals
+698|M|Less red tape and lower fees for small firms
+699|O|Fund the Begin, Rabin and Ben-Gurion centres

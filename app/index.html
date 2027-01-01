@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knesset Tracker</title>
+<meta name="claude:search" content="An English-language tracker for Israel's parliament. Pick any MK from a chamber of 120 faces or a filterable list and open their voting record, news, bills, allies and committees. See who runs each of the 24 ministries, including ministers with no seat in the Knesset, with their bills, news and questions from MKs. Follow a single newsfeed of debates, votes and what's coming up, and see where every submitted bill stands and which are stuck in committee. White, clean, portrait-led look. Also known as a parliament or MK tracker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><div>
+<a class="brand" href="#mks">Knesset Tracker</a>
+<nav aria-label="Main"><a href="#mks">MKs</a><a href="#government">Government</a><a href="#bills">Bills &amp; committees</a><a href="#news">Newsfeed</a></nav>
+<div class="find"><input id="gq" type="search" placeholder="Search" aria-label="Search MKs, ministers, ministries, bills, committees and topics" autocomplete="off"><div id="hits" hidden></div></div>
+</div></header>
+<main id="m"><h1>Loading the Knesset…</h1></main>
+<script src="app.js"></script>
+</body>
+</html>

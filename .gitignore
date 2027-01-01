@@ -1,0 +1,16 @@
+old/
+site/
+data/scan/
+data/news_scan.json
+data/gov_scan.json
+data/plenum/
+data/photos/
+data/commons/
+data/qdocs/
+/knesset_data.json
+/content.json
+/build.py
+/knesset_fetch.py
+__pycache__/
+.DS_Store
+.claude/settings.local.json

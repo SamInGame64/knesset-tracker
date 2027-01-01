@@ -1,0 +1,423 @@
+[
+ {
+  "id": "inquiry",
+  "title": "Set up a state inquiry into October 7",
+  "by": [
+   "Yashar",
+   "Together",
+   "Yisrael Beytenu",
+   "The Democrats",
+   "Joint List"
+  ],
+  "text": "All five lists told Ynet or voters they wanted a state commission of inquiry. Four said it would be the government's first decision.",
+  "votes": {
+   "46751": "for"
+  },
+  "now": "Mostly kept. The bill passed its first hurdle, and the cabinet approved a five-member commission on 14 December.",
+  "state": "kept",
+  "src": [
+   [
+    "Ynet party survey (Hebrew)",
+    "https://www.ynet.co.il/news/elections2026/article/yokra14915209"
+   ]
+  ]
+ },
+ {
+  "id": "term",
+  "title": "Limit how long a prime minister can serve",
+  "by": [
+   "Together",
+   "Yisrael Beytenu",
+   "The Democrats"
+  ],
+  "text": "Together and the Democrats promised an eight-year cap. Yisrael Beytenu promised a two-term limit.",
+  "votes": {
+   "46750": "for"
+  },
+  "now": "In progress. The bill passed its first hurdle and needs three more votes.",
+  "state": "progress",
+  "src": [
+   [
+    "Polimeter comparison (Hebrew)",
+    "https://polimeter.co.il/compare"
+   ],
+   [
+    "Yisrael Beytenu platform (Hebrew)",
+    "https://beytenu.org.il/party-platform/"
+   ]
+  ]
+ },
+ {
+  "id": "draft",
+  "title": "No blanket draft exemptions for the ultra-Orthodox",
+  "by": [
+   "Yashar",
+   "Together",
+   "Yisrael Beytenu",
+   "The Democrats"
+  ],
+  "text": "Each promised service for everyone. Eisenkot said it was the one issue he would not compromise on. Liberman's slogan was “100% for those who serve, 0% for draft evaders”. Yashar's plan did allow a 3% deferral.",
+  "votes": {
+   "46755": "against",
+   "46756": "against"
+  },
+  "now": "In doubt. They voted down two bills freezing arrests, but on 20 December the cabinet approved principles for regulating the status of full-time yeshiva students. Critics call that an exemption. The government calls it a roadmap to more enlistment.",
+  "state": "doubt",
+  "src": [
+   [
+    "Ynetnews",
+    "https://www.ynetnews.com/article/h1on6ke1qg"
+   ],
+   [
+    "JNS",
+    "https://www.clevelandjewishnews.com/jns/eisenkot-government-advances-haredi-draft-exemption-despite-warnings/article_966fccbe-6022-5a52-8635-f932c6d9bead.html"
+   ]
+  ]
+ },
+ {
+  "id": "yeshiva",
+  "title": "Protect full-time yeshiva students from the draft",
+  "by": [
+   "Shas",
+   "United Torah Judaism"
+  ],
+  "text": "Both ultra-Orthodox parties campaigned on settling the legal status of Torah students.",
+  "votes": {
+   "46755": "for",
+   "46756": "for"
+  },
+  "now": "In progress. Both bills failed, but UTJ joined the government with a promise of legislation.",
+  "state": "progress",
+  "src": [
+   [
+    "Draft positions compared (Hebrew)",
+    "https://polimeter.co.il/compare/draft"
+   ]
+  ]
+ },
+ {
+  "id": "courts",
+  "title": "Protect the independence of the courts",
+  "by": [
+   "Yashar",
+   "The Democrats"
+  ],
+  "text": "Yashar promised laws guaranteeing judicial independence. The Democrats promised to repeal the previous government's judicial changes.",
+  "votes": {
+   "46857": "for",
+   "46914": "for"
+  },
+  "now": "Kept so far. Both laws were repealed in December.",
+  "state": "kept",
+  "src": [
+   [
+    "Polimeter comparison (Hebrew)",
+    "https://polimeter.co.il/compare"
+   ]
+  ]
+ },
+ {
+  "id": "minority",
+  "title": "Never join a minority government",
+  "by": [
+   "Yisrael Beytenu"
+  ],
+  "person": 427,
+  "text": "In August, party leader Avigdor Liberman said: “I will not enter a minority government.”",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Broken. Liberman is now defense minister in one.",
+  "state": "broken",
+  "src": [
+   [
+    "Ynetnews",
+    "https://www.ynetnews.com/article/h1on6ke1qg"
+   ]
+  ]
+ },
+ {
+  "id": "raam",
+  "title": "Keep Ra'am out of the government",
+  "by": [
+   "Yashar"
+  ],
+  "person": 30836,
+  "text": "Gadi Eisenkot set conditions for partners that excluded Ra'am.",
+  "disputed": true,
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Disputed. Ra'am has no ministers, but its 8 votes were essential to the 58–50 approval of the government.",
+  "state": "doubt",
+  "src": [
+   [
+    "Ynetnews",
+    "https://www.ynetnews.com/article/h1on6ke1qg"
+   ]
+  ]
+ },
+ {
+  "id": "arab",
+  "title": "Not rely on Arab parties to govern",
+  "by": [
+   "Together"
+  ],
+  "person": 23511,
+  "text": "List leader Naftali Bennett said in April he would not rely on Arab parties. In December he refused to back a government that did.",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Bennett kept it. The other 11 MKs on his list voted for the government and split from him over it.",
+  "state": "doubt",
+  "src": [
+   [
+    "Wikipedia: Together",
+    "https://en.wikipedia.org/wiki/Together_(Israel)"
+   ]
+  ]
+ },
+ {
+  "id": "likuddraft",
+  "title": "Draft 23,000 ultra-Orthodox men in three years",
+  "by": [
+   "Likud"
+  ],
+  "disputed": true,
+  "text": "Netanyahu promised a framework to enlist 23,000 over three years, with personal penalties for those who don't.",
+  "votes": {
+   "46755": "against",
+   "46756": "against"
+  },
+  "now": "Disputed. Likud voted to freeze arrests of yeshiva students. It could argue that a freeze buys time for a draft law, while critics say it removes the penalties it promised.",
+  "state": "doubt",
+  "src": [
+   [
+    "Polimeter: Likud (Hebrew)",
+    "https://polimeter.co.il/parties/likud"
+   ]
+  ]
+ },
+ {
+  "id": "haredi",
+  "title": "Stay out of a government with ultra-Orthodox parties",
+  "by": [
+   "Yisrael Beytenu"
+  ],
+  "text": "In September, party leader Avigdor Liberman ruled out having Arab or ultra-Orthodox parties in a government.",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Broken. Yitzhak Goldknopf of United Torah Judaism is housing minister in the same cabinet.",
+  "state": "broken",
+  "src": [
+   [
+    "Wikipedia: campaign",
+    "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election_campaign"
+   ]
+  ],
+  "person": 427
+ },
+ {
+  "id": "indict",
+  "title": "Bar anyone facing criminal charges from being prime minister",
+  "by": [
+   "The Democrats",
+   "Yisrael Beytenu"
+  ],
+  "text": "Both platforms promised to write this into law.",
+  "votes": {
+   "46750": "for"
+  },
+  "now": "In progress. The term-limits bill covers it and passed its first hurdle. Some in the coalition dislike this part.",
+  "state": "progress",
+  "src": [
+   [
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
+   ]
+  ]
+ },
+ {
+  "id": "policeind",
+  "title": "Keep politicians out of police investigations",
+  "by": [
+   "Yashar"
+  ],
+  "text": "Yashar's platform promised to protect police independence in law.",
+  "votes": {
+   "46752": "for"
+  },
+  "now": "In progress. The bill undoing the minister's control passed its first hurdle.",
+  "state": "progress",
+  "src": [
+   [
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
+   ]
+  ]
+ },
+ {
+  "id": "agbind",
+  "title": "Make the attorney general's opinions binding",
+  "by": [
+   "The Democrats"
+  ],
+  "text": "The Democrats promised to protect the independence of government legal advice in law.",
+  "votes": {
+   "46914": "for"
+  },
+  "now": "Partly kept. The 2026 law that weakened the role was repealed in December.",
+  "state": "kept",
+  "src": [
+   [
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
+   ]
+  ]
+ },
+ {
+  "id": "draftfirst",
+  "title": "Join no government without a draft law",
+  "by": [
+   "Shas",
+   "United Torah Judaism"
+  ],
+  "text": "Shas said in May it wouldn't enter a coalition until the status of Torah students was settled. UTJ's leader said his party needed a draft law first.",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Disputed. Shas stayed out. UTJ joined on a promise of legislation, before any law had passed.",
+  "state": "doubt",
+  "src": [
+   [
+    "Polimeter: Shas (Hebrew)",
+    "https://polimeter.co.il/parties/shas"
+   ],
+   [
+    "Wikipedia: campaign",
+    "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election_campaign"
+   ]
+  ],
+  "disputed": true
+ },
+ {
+  "id": "noeisen",
+  "title": "Refuse a government led by Eisenkot",
+  "by": [
+   "Otzma Yehudit"
+  ],
+  "text": "A week before the election, Itamar Ben-Gvir said he opposed a government with Gadi Eisenkot.",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Kept.",
+  "state": "kept",
+  "src": [
+   [
+    "Polimeter: Otzma Yehudit (Hebrew)",
+    "https://polimeter.co.il/parties/otzma-yehudit"
+   ]
+  ]
+ },
+ {
+  "id": "noarab",
+  "title": "Oppose a government that depends on Arab parties",
+  "by": [
+   "Likud"
+  ],
+  "text": "Likud's campaign said such a government would be a security risk.",
+  "votes": {
+   "46858": "against"
+  },
+  "now": "Kept. Likud voted against, but the government was approved.",
+  "state": "kept",
+  "src": [
+   [
+    "Times of Israel",
+    "https://www.timesofisrael.com/everything-you-need-to-know-tois-guide-to-the-37-parties-that-israelis-can-finally-choose-from/"
+   ]
+  ]
+ },
+ {
+  "id": "inqlikud",
+  "title": "No October 7 inquiry picked by the Supreme Court president",
+  "by": [
+   "Likud"
+  ],
+  "text": "Benjamin Netanyahu wanted a commission set up by broad agreement instead.",
+  "votes": {
+   "46751": "against"
+  },
+  "now": "Blocked. Likud voted against, but the bill advanced and the cabinet set up its own commission.",
+  "state": "blocked",
+  "src": [
+   [
+    "Polimeter: Likud (Hebrew)",
+    "https://polimeter.co.il/parties/likud"
+   ]
+  ]
+ },
+ {
+  "id": "judgekeep",
+  "title": "Defend the change to how judges are chosen",
+  "by": [
+   "Likud"
+  ],
+  "text": "In June, then justice minister Yariv Levin said any court interference with the change would be void.",
+  "votes": {
+   "46856": "against"
+  },
+  "now": "Blocked. The change was repealed in December.",
+  "state": "blocked",
+  "src": [
+   [
+    "Polimeter comparison (Hebrew)",
+    "https://polimeter.co.il/compare"
+   ]
+  ]
+ },
+ {
+  "id": "agcut",
+  "title": "Cut back the attorney general",
+  "by": [
+   "Otzma Yehudit",
+   "Religious Zionist Party"
+  ],
+  "text": "Otzma Yehudit wanted the attorney general fired at once. The Religious Zionist Party wanted the job split in two.",
+  "votes": {
+   "46914": "against"
+  },
+  "now": "Blocked. Both parties are in opposition, and the law that weakened the role was repealed.",
+  "state": "blocked",
+  "src": [
+   [
+    "Polimeter: Otzma Yehudit (Hebrew)",
+    "https://polimeter.co.il/parties/otzma-yehudit"
+   ],
+   [
+    "Polimeter: Religious Zionism (Hebrew)",
+    "https://polimeter.co.il/parties/religious-zionism"
+   ]
+  ]
+ },
+ {
+  "id": "shield",
+  "title": "Delay trials of serving prime ministers and ministers",
+  "by": [
+   "Religious Zionist Party"
+  ],
+  "text": "The party's September legal plan would postpone some cases until a leader's term ends.",
+  "votes": {
+   "46750": "against"
+  },
+  "now": "Blocked for now. The house is moving the other way, with a bill to bar leaders facing charges.",
+  "state": "blocked",
+  "src": [
+   [
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
+   ]
+  ]
+ }
+]

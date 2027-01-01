@@ -1,0 +1,350 @@
+0|A|Nation-state law: promote Jewish settlement
+1|C|Nation-state law: the name of the state
+2|O|Responsibility for harm in online spaces
+3|F|Collect and publish data on murders of women and domestic violence
+4|P|Tougher penalties for sports violence and a ban on face coverings
+5|O|Stop blanket bans on fans at sports events
+6|P|Let the anti-money-laundering authority supervise financial services
+7|P|Temporary asset seizure before charges in money laundering cases
+8|A|Ban money transfers to an authority that supports terror
+9|F|Ban discrimination in housing
+10|F|Ban interfering with breastfeeding in public
+11|F|Higher no-proof damages for discrimination in shops and venues
+12|F|Let courts issue orders to stop discrimination in shops and venues
+13|R|Ban interfering with tefillin stands in public and in schools
+14|M|Ban deals that force one price for delivery and dine-in food
+15|P|Ban questioning sex crime victims about their sexual past
+16|F|Ban conversion therapy for minors
+17|O|Defamation: protect social groups
+18|A|Ban work permits for Palestinian Authority residents
+19|P|Ban paying for personalised online sexual content
+20|P|Make the ban on paying for prostitution permanent
+21|E|Regulate waste and set up a national waste authority
+22|S|Add civilian and economic resilience to national security strategy
+23|E|Electricity supply
+24|D|Extend free daily school meals to more pupils
+25|S|Require non-military policy options to be examined
+26|L|Safety and health at work
+27|H|Health insurance: hospital care at home
+28|H|Health insurance: choice between providers
+29|H|Health insurance: lift limits on lone residents who were abroad
+30|H|Cap what patients pay for prescription medicine
+31|H|Refund ambulance trips for people of retirement age
+32|H|Refund travel to cancer treatment and dialysis
+33|H|Refunds for ambulance evacuation
+34|H|Lower health insurance payments in outlying areas
+35|H|Widen patients' choice of provider
+36|H|More choice and equal access to health care in outlying areas
+37|H|Availability of medical services
+38|H|Health insurance: rare diseases
+39|H|Fund transport to hospital
+40|H|Health funds must give reasons for their answers
+41|H|Subsidise portable oxygen machines
+42|A|Limit health cover for people who took part in terror
+43|H|Stop health funds unreasonably refusing to work with pharmacies
+44|H|No waiting period for health cover for students abroad
+45|H|Complaints to the health ombudsman
+46|H|Set maximum waiting times and travel distances for treatment
+47|H|Dental care for people aged 60 and over
+48|H|Commission on national long-term care insurance
+49|H|National long-term care insurance
+50|O|End film censorship
+51|B|Rebuild rehabilitation areas in Kfar Shalem
+52|F|Family court: same-sex couples
+53|M|Bank of Israel account for customers under foreign sanctions
+54|M|Unified ownership rules
+55|F|Civil unions
+56|C|Courts: vexatious litigants
+57|C|Rules for the Judicial Selection Committee
+58|C|Recording hearings in family court
+59|C|Require unanimous judges for criminal convictions
+60|C|Special court divisions for sex crimes
+61|C|Courts: limits concerning MKs
+62|C|Appeals when a Supreme Court judge refuses to step aside
+63|C|Publish family court rulings
+64|C|How Supreme Court panels and rehearings are decided
+65|C|Transparency in legal proceedings
+66|C|Undo the change to how judges are chosen
+67|C|Undo the change to how judges are chosen
+68|V|Soldiers can state whether they want a military burial
+69|V|Military burial for soldiers who died by suicide after combat trauma
+70|L|End mandatory retirement age
+71|O|Protect memorials and heritage symbols
+72|O|Protect the status of national sites
+73|O|Yad Ben-Gurion appointments to the Ben-Gurion Institute
+74|A|Report terror charges against students
+75|L|Labour law changes
+76|L|More sick leave to care for a partner
+77|L|Leave after a child is assaulted or abused
+78|L|Leave when a child is in hospital
+79|L|Extra days off for a sick child
+80|L|Leave to care for a sick grandchild
+81|L|Self-declared sick leave
+82|L|Allow a negative sick-day balance
+83|L|A sick-day fund
+84|L|Pay sick leave from the first day
+85|L|Paid leave to take a relative to a medical test
+86|C|Status of the opposition in local councils
+87|F|Wiretap law: parents of children under 10
+88|A|No citizenship for some children born to West Bank mothers
+89|A|Make limits on Palestinian family unification permanent
+90|M|Council tax discount for older people in homes they don't own
+91|M|Council tax discount for older people
+92|H|Fund for medicines for older people on low incomes
+93|T|Public parking spaces for older people
+94|T|Free parking from age 70
+95|T|Free public transport for Holocaust survivors and Prisoners of Zion
+96|E|Climate law
+97|S|Extend legal deadlines for people on emergency reserve duty
+98|F|Women on Knesset candidate lists
+99|C|Update addresses for voting
+100|W|Secure access to food in emergencies
+101|W|Income support for pupils
+102|W|Allow a more valuable car while on income support
+103|W|Link pensioners' income support to the average wage
+104|W|Fund uncovered medicine for children of parents on income support
+105|W|Income support for single parents of babies
+106|W|More income support from the third child
+107|W|Dignified living for older people
+108|B|Compensation for residents of the Horshot Park site (Abu Kabir)
+109|F|Secure contact between children and their parents
+110|L|Count hospital security as preferred work
+111|W|Insolvency cover for self-employed people with one main client
+112|W|Survivor's insurance for widowers
+113|W|Withdraw child savings without parents' signature
+114|W|Stop cutting care benefit for people who employ a foreign carer
+115|W|End the income test for care benefit
+116|W|End the income test for Holocaust survivors' care benefit
+117|W|End the “housewife” status in national insurance
+118|W|Benefit for postnatal depression
+119|W|Bereavement benefit for self-employed people
+120|W|Bereavement benefit
+121|W|Mobility benefit for ventilated children from three months
+122|W|Survivor's benefit for widows who remarry
+123|W|Unemployment pay during unpaid leave
+124|W|Unemployment pay for interns
+125|W|Unemployment pay for self-employed people
+126|W|Hospital stay benefit for self-employed people
+127|L|Lower insurance payments for employers who hire immigrants
+128|W|Paid leave for partners after a stillbirth
+129|W|Let self-employed mothers work part time on maternity pay
+130|W|War-time living allowance for sole traders
+131|S|Longer unemployment pay for reservists
+132|W|Longer benefits for cancer patients
+133|W|More time to claim benefits
+134|W|More time to claim for hearing loss
+135|W|Longer back payment of benefits
+136|W|Longer unemployment pay for young people
+137|W|No gap in survivors' benefits for young orphans
+138|W|Limit deductions from disability benefit for child support
+139|W|Let disabled people earn more before losing benefits
+140|W|Raise child benefit
+141|W|Raise old-age pensions and link them to the average wage
+142|W|Raise old-age pensions and dependants' supplements
+143|W|Who counts as a disabled child
+144|L|Count youth village guiding as preferred work
+145|W|Notice before collecting debts
+146|W|National insurance rules for housewives
+147|W|Raise maternity pay
+148|W|Wider entitlement to the death grant
+149|W|Equal rights for widowers and widows
+150|W|Set old-age pensions by the average wage
+151|W|Raise disability benefit to the minimum wage
+152|W|Benefits for parents who resign to care for a child
+153|S|Maternity pay for women in the reserves
+154|W|Old-age pension for disabled people
+155|W|Base disability benefit on the minimum wage
+156|S|How reserve pay is worked out in emergencies
+157|H|Pay for ambulances for women in labour
+158|W|Fund aides for children who can't attend daycare
+159|S|How days are counted for reservists in emergencies
+160|F|Stop benefits arising from polygamy
+161|W|Default investment track for children's long-term savings
+162|H|Grant for home births
+163|S|Grant for long reserve duty for discharged soldiers
+164|S|Grant for self-employed reservists who lost income in the war
+165|W|Equal birth grant from the second child
+166|L|Bigger grant for farm and tourism work near the northern border
+167|W|Tell people what benefits they're owed
+168|L|Count informal education as preferred work
+169|L|Count work in disability services as preferred work
+170|L|Preferred work in northern and southern border towns
+171|L|Count education, culture and sport as preferred work
+172|W|Update old-age pensions with the minimum wage
+173|W|Exempt students from national insurance
+174|V|Exempt disabled veterans from national insurance
+175|W|No national insurance payments until age 21
+176|W|Exempt students from payments based on parents' income
+177|W|Exempt secondary pupils from national insurance
+178|C|Knesset oversight of changes to the mobility agreement
+179|S|Tie lower national insurance to meeting draft duties
+180|W|Old-age pension for disabled people
+181|W|Disability benefit for immigrants
+182|W|Disability benefit for housewives
+183|W|Dependants' benefit and old-age pension
+184|L|Count youth movement coordinators as preferred work
+185|W|Change how old-age pensions are indexed
+186|W|Level of the mobility benefit
+187|W|Higher care benefits for people who employ two carers
+188|A|Strip benefits from attackers
+189|F|Remove child benefit from polygamous families
+190|W|Who gets high-risk pregnancy benefit
+191|W|Who gets maternity pay
+192|W|Pay benefits for the time before a claim
+193|W|Pay high-risk pregnancy benefit for the whole period
+194|W|Top up pensions for disabled people earning under the minimum wage
+195|M|Limit bank fees when a direct debit fails
+196|M|Banks must report financial abuse of older people
+197|M|Banks must tell customers when an account is seized
+198|M|Lower the cost of mortgage repayments
+199|M|Banks must offer financial guidance
+200|M|Require machines for cash and cheque deposits
+201|M|Protect older immigrants from financial harm
+202|M|Tell borrowers about early repayment fees
+203|M|Clear information on fees and interest
+204|M|Banks must share details of insurance policies
+205|M|Stop banks refusing service over foreign sanctions
+206|M|Interest on money in current accounts
+207|P|Duties when buying or selling a damaged car
+208|L|Protect newly widowed workers from dismissal
+209|P|Longer closure orders for places used for crime
+210|M|Cap fees for handling care benefit claims
+211|D|Tighter supervision of daycare centres
+212|C|Mediation law
+213|S|Protect army bases
+214|R|Protect old places of worship
+215|P|Police powers over sex offenders under supervision
+216|R|Protect the Temple Mount compound
+217|L|Stronger protection for whistleblowers at work
+218|O|Protect journalists
+219|O|Protect minors online with an age limit
+220|V|Don't publish details of the dead or injured before families are told
+221|M|Ban extra fees on online purchases
+222|M|Ban card-only payment
+223|M|Ban unfair pressure on buyers in emergencies
+224|M|Cancel ongoing contracts online
+225|M|Limits on special sales
+226|M|Bills that non-Hebrew speakers can read
+227|M|Equal return terms for shoppers and businesses
+228|M|A human on the phone for older customers
+229|M|Production and expiry dates in the Hebrew calendar
+230|M|Compensation for long waits on service lines
+231|M|Cap on account charges
+232|M|Cheaper appliances sold without a warranty
+233|M|Change details on a flight or cruise ticket
+234|M|A phone option just for cancelling
+235|M|Readable expiry dates on products
+236|M|Pay only for what you use in ongoing contracts
+237|L|Digital payslips and wage records
+238|D|Put the national flag in every classroom
+239|O|Penalise disrespect to the national anthem
+240|B|Public housing: right to buy
+241|B|Housing for people waiting for public housing
+242|R|Appoint associate judges to the Great Rabbinical Court
+243|M|No arrest orders over small debts
+244|M|Limit how much banks can seize
+245|M|Limit seizing older people's belongings
+246|V|Debtors pay the fee when terror victims collect debts
+247|M|Freeze late interest during strikes
+248|M|Pause debt cases for released prisoners
+249|M|Mandatory fast track for debt collection
+250|M|Afternoon opening hours at debt offices
+251|C|Universal Declaration of Human Rights
+252|S|Wi-Fi in shelters near the border
+253|S|Fines for blocking access to shelters
+254|S|Supervise shared shelters
+255|A|Let Israelis enter and move freely in Gaza
+256|L|Clearer information on pension contributions
+257|C|Committee that vets senior appointments
+258|F|Women on public company boards
+259|M|Monopolies must publish financial reports
+260|E|State companies: environmental reports
+261|F|Fair representation in state bodies and companies
+262|C|Directors' pool for state companies
+263|H|End-of-life patients: treatment preferences
+264|H|Doctor-prescribed death for terminal patients
+265|H|Keep epinephrine injectors in restaurants
+266|O|Identity documents
+267|H|Refund taxi rides to hospital
+268|V|Job protection for the war-wounded
+269|S|Longer job protection for reservists
+270|O|Outer space
+271|A|Annex the West Bank
+272|A|Annex the Jordan Valley and northern Dead Sea
+273|A|Annex Maale Adumim
+274|A|Annex Israeli cities in the West Bank
+275|F|Gender analysis of public budgets
+276|P|Tougher penalties for contact with Iranian agents
+277|E|Agriculture law
+278|W|Raise the annual grant to Holocaust survivors
+279|M|Repeal tax breaks for eastern border towns
+280|A|Sanctions on supporters of terror
+281|C|Keep the attorney general's advice binding
+282|L|Monthly working hours
+283|C|Wills that favour a carer
+284|L|Shorter visa cancellation for foreign workers
+285|C|Witnesses must appear before Knesset committees
+286|C|A Knesset commissioner for future generations
+287|P|Carrying licensed guns into public places
+288|L|Recognise immigrants' work experience
+289|S|Declare Qatar an enemy state
+290|A|Outlaw the Muslim Brotherhood and parties said to back terror
+291|F|End automatic custody for mothers of young children
+292|F|Limit judges handing custody decisions to social workers
+293|W|Train professionals to spot child abuse
+294|W|Train professionals to spot abuse of children and dependants
+295|D|Train teachers on gender and sexual orientation
+296|B|Grant to buy a home in Jerusalem
+297|B|Grant to buy a home in priority areas
+298|S|Loans to fortify homes near the border
+299|A|Fast-track new communities
+300|A|Don't return attackers' bodies
+301|V|Punitive damages for terror victims
+302|A|Fight states that support terror
+303|P|Fight protection rackets
+304|F|Fight polygamy
+305|C|Bar officials convicted of serious corruption
+306|O|Holocaust remembrance museums
+307|D|Limit academic ties with groups hostile to Israel
+308|D|New colleges in outlying areas
+309|D|Fair representation on the higher education council
+310|D|Free tuition for students below the poverty line
+311|D|Fire academics for incitement or support for terror
+312|E|Abolish the Groundnuts Board
+313|E|Abolish the Poultry Board
+314|E|Regulate poultry production and sales
+315|W|National food security project
+316|E|Don't cut off water over council debts
+317|E|Water discounts for eligible groups
+318|R|Water discounts for places of worship
+319|E|Prevent water pollution
+320|P|Database to fight paedophilia
+321|S|Lie detector tests for security cabinet members
+322|S|National security cabinet
+323|C|Public authorities' opinions on new laws
+324|C|Ethics rules for ministers
+325|B|Rehousing older people during earthquake strengthening
+326|B|Allow lifts to be installed for special reasons
+327|M|Don't collect fines before they're due
+328|M|Duty to trace debtors
+329|V|Collect compensation set by military courts
+330|R|Centre in memory of Rabbi Nachman of Breslov
+331|S|Medical studies for people who served
+332|L|Freelance workers' status
+333|B|Who pays the estate agent's fee
+334|E|Recycling in public buildings
+335|P|Youth trials behind closed doors
+336|A|Limit state liability for damage linked to terror
+337|V|State help with life insurance for disabled veterans' mortgages
+338|V|Injuries outside service during wartime
+339|V|Soldiers wounded in regular service
+340|V|More entitlements for disabled veterans
+341|O|Commemorate the victims of the Kafr Qasim massacre
+342|M|Council tax discount for disabled people
+343|M|Council tax discount for a second disabled child
+344|F|Council tax exemption for women who stayed in a shelter
+345|M|Let pension advisers represent clients at the tax authority
+346|M|Let pension advisers represent clients at the tax authority
+347|H|Regulate arts therapy
+348|H|Health profession certificates for people with training
+349|R|Separate bathing areas for men and women

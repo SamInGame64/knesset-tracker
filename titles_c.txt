@@ -1,0 +1,340 @@
+700|B|Promote affordable housing
+701|C|Improve public sector service
+702|M|Cap lawyers' fees for debt warning letters
+703|C|Fee for complaints against lawyers
+704|R|Let councils decide on Shabbat business opening
+705|A|Use “Judea and Samaria” in Israeli law
+706|M|Require firms to offer car insurance
+707|M|One car policy for a driver with two vehicles
+708|H|More medical equipment in outlying areas
+709|H|Prioritise medical equipment for outlying areas
+710|H|Prioritise medical equipment for outlying areas
+711|H|Handling medical waste
+712|H|Tenders for vending machines
+713|H|Acute care centres
+714|H|Tell patients about possible benefits
+715|C|Ban restraining prisoners in medical facilities
+716|A|Bar the Red Cross from prisons
+717|P|Powers over alternatives to prison
+718|C|Prisoners' petitions: right to appeal
+719|C|Length of prison visits
+720|M|Limit early repayment fees on mortgages
+721|M|Dormant bank accounts
+722|M|Cooling-off period for the bank supervisor
+723|E|Ban trawl fishing
+724|E|Better protection for mature trees
+725|M|No customs charge for inspecting goods
+726|P|End the minister's control over police policy
+727|P|Repeal the 2022 law on the minister's police powers
+728|P|Suspend officers accused of violence
+729|P|Police independence from politicians
+730|P|Better handling of police violence complaints
+731|P|Undo the minister's control of police investigations
+732|P|Police independence
+733|P|Limits on officers' orders to the public
+734|C|Statistics on local councils
+735|P|Security for threatened council company staff
+736|C|Pay for city councillors
+737|C|Council tenders committees
+738|M|Councils must trace debtors
+739|C|Council companies must disclose documents
+740|C|Broadcast council meetings
+741|C|Pay for city councillors
+742|C|Term length for council legal advisers
+743|C|Accountant-client confidentiality
+744|H|Don't recognise medical degrees from hostile states or the PA
+745|H|Braille on medicines
+746|T|Not renewing vehicle licences
+747|T|Ban off-road driving outside marked routes
+748|T|Ban mobile cameras for parking fines
+749|T|Let councils enforce traffic laws
+750|T|Cancel a fine if you fit safety systems
+751|T|Delay the new parking rules
+752|T|Cap vehicle licence fees
+753|T|Cap hospital parking fees
+754|T|Cap hospital parking fees
+755|T|Rules for bus shelters
+756|T|Let councils handle vehicle licensing
+757|T|Lower fines for paying straight away
+758|T|Appeal against higher transport fares
+759|T|Panic buttons on buses
+760|T|Licence plates on e-bikes and scooters
+761|T|Parking for pregnant women and parents of babies
+762|T|Marked parking for pregnant women
+763|T|Compensation for late buses
+764|T|Competition through ride sharing
+765|T|Late interest on parking fines
+766|T|Change how car parks charge
+767|T|First ten minutes free in car parks
+768|T|A hotline for complaints about bus drivers
+769|T|Pay for public transport by credit card
+770|M|Bigger tax credit for hospital donations in outlying areas
+771|M|Tax breaks for some regional councils
+772|M|Tax breaks for communities
+773|M|Cut capital gains tax
+774|M|Savings fund deposits for self-employed people
+775|M|Index the tax cap on employees' savings funds
+776|M|Tax credit for donated food
+777|M|Tax credit for Beersheba residents
+778|R|Company car tax for Shabbat observers
+779|M|Investment accounts
+780|M|Extra tax on state pensions
+781|M|Deduct mortgage interest and help home buyers
+782|M|Tax credits for foster families
+783|M|Tax credits for students and their parents
+784|M|Tax rules for digital currency
+785|M|Income tax exemption for disabled people
+786|M|No tax on Paralympic athletes' grants
+787|R|Savings funds for farmers who keep the sabbatical year
+788|M|Which communities get tax breaks
+789|M|Tax credit for donations in priority areas
+790|M|Council tax exemption for yeshivas and pre-army academies
+791|M|Council tax exemption for technology colleges
+792|M|Council tax exemption for daycares
+793|S|Help reservists into farming and settlement
+794|P|Tougher penalties for extortion gangs
+795|P|Wider penalties for links to organised crime
+796|P|Wider penalties for links to organised crime
+797|P|Keep violent offenders away from their victims
+798|P|Keep sex offenders away: the offender's age
+799|H|Ambulance service: remote medicine
+800|H|Intensive care ambulances across the country
+801|E|Prepare for oil spills at sea
+802|M|Payment deadlines for building work
+803|V|Grant for families of hostages whose bodies were returned
+804|S|Medical school funding for fighters
+805|F|Party funding: women in Knesset elections
+806|F|Party funding: women on candidate lists
+807|S|An authority for reservists
+808|V|A recovery authority for the north
+809|B|Tax on an unused second home
+810|B|Wider tax relief for buying from a developer
+811|M|Who can represent taxpayers on property tax
+812|B|Tax bands for a single home and rental buildings
+813|D|Repeal the ban on teachers with Palestinian degrees
+814|A|Stop humanitarian aid to the enemy
+815|R|Limit mosque loudspeakers
+816|M|No VAT on goods donated to security forces
+817|M|No VAT on period products
+818|M|No VAT on textbooks
+819|M|No VAT on medicine
+820|M|New small businesses exempt from VAT
+821|M|No VAT on donations to outlying hospitals
+822|M|No VAT on life-extending drugs outside the state list
+823|M|No VAT on safe rooms in border communities
+824|M|Fixed tax on tobacco
+825|W|Earlier start at rehabilitation daycares
+826|W|Rehabilitation daycares: status of people doing service
+827|A|Status of the Settlement Division
+828|S|Grant to build a safe room
+829|D|School meals for at-risk teenagers
+830|S|Emergency control centres in border towns
+831|R|Population registry: who is a Jew
+832|C|ID cards for Israelis living abroad
+833|F|Aramean nationality in the registry
+834|F|Register a partner as a parent
+835|F|Register an additional parent
+836|V|More help with memorial costs for bereaved families
+837|V|Recognise fallen soldiers in unusual cases
+838|V|Exceptions committee for recognising the fallen
+839|V|Foreign carer permits for bereaved families
+840|V|Support for bereaved siblings
+841|V|Payments to bereaved siblings
+842|V|Support for mothers of a fallen soldier's children
+843|E|Ban cutting off electricity
+844|E|Collecting electricity bills
+845|E|One app to pay for car charging
+846|E|Environmental review in the electricity sector
+847|E|Compensation for long power cuts
+848|E|Cheaper electricity for outlying hospitals
+849|E|Cheaper electricity for older immigrants
+850|S|Rental priority for combat reservists
+851|S|Free utilities for lone soldiers
+852|F|Use of a deceased man's sperm
+853|E|Public companies must report environmental risks
+854|E|Report environmental support
+855|W|Holocaust survivors: extra income
+856|W|Equal rights for Holocaust survivors who came after 1953
+857|O|Mobile phone masts on state property
+858|B|Repeal the absentee property law
+859|C|Publish the names of judges in complaints
+860|C|A commission for future generations
+861|C|An ombudsman for prisoners
+862|C|Independent complaints body for state lawyers
+863|W|Complaints body for social workers
+864|F|Gender equality workshops in early childhood
+865|C|Time limit for pre-sentence reports
+866|C|Maximum detention and grounds for arrest
+867|C|Compensation for arrest
+868|C|Compensation for people released from arrest
+869|C|Filing criminal appeals
+870|M|When fines must be paid
+871|C|Conflicts of interest when investigating the attorney general
+872|S|Tie student aid to meeting draft duties
+873|E|Help for farmers near the border
+874|V|Help for families hit by October 7
+875|V|Help for families of people murdered on October 7
+876|B|Help for mortgage holders hit by rising rates
+877|H|Label healthy dishes in restaurants
+878|W|Secure living income for new immigrants
+879|D|Hebrew lessons for new immigrants
+880|S|Powers to deal with drones
+881|P|Prevent online payment fraud
+882|P|Security patrols by local councils
+883|A|Administrative detention for terror group members
+884|S|Emergency powers changes
+885|A|Sanctions on supporters of terror
+886|L|Teenagers working on the day of rest
+887|L|Longer paid parental leave
+888|L|Protect women from dismissal proceedings
+889|L|How part months count for working mothers
+890|S|Time off for parents when a partner is in the reserves
+891|S|Time off work while a partner is in the reserves
+892|L|Sick days during pregnancy
+893|L|Time off for high-risk pregnancy
+894|L|Time off for high-risk pregnancy
+895|F|Dedicated parental leave for fathers
+896|F|Parental leave for partners of students
+897|F|Parental leave for female couples
+898|F|Parental leave for men
+899|F|Parental leave for single parents
+900|F|Parental leave reserved for fathers
+901|L|Lower fees for foreign workers in care homes
+902|L|No pension duty for foreign home carers
+903|L|No pension duty for foreign farm workers
+904|L|A contact point for employers of home carers
+905|L|Lower fees for foreign hotel workers
+906|W|Foreign carer permits from age 85
+907|L|Temporary replacement foreign workers
+908|A|Encourage Gaza residents to leave
+909|A|Encourage West Bank residents to leave
+910|W|Pass surplus food to food charities
+911|V|Combat injury medal
+912|M|Fair limits on seizing assets held by others
+913|F|Enforce pay gap reporting by state suppliers
+914|L|Limit outsourcing in the public service
+915|V|Principles for freeing hostages
+916|B|Renewal of dangerous buildings
+917|B|Renewal of rehabilitation areas in Kfar Shalem
+918|E|Compensate farms for man-made disasters
+919|M|Price controls on basic healthy food
+920|M|Price controls on baby food
+921|M|Price controls on nappies
+922|M|Price controls on baby products
+923|M|Limit retail margins on farm produce
+924|M|Spread debt payments without interest
+925|H|Crisis intervention teams
+926|H|Mental health crisis teams
+927|C|Zionism as a guiding value for government
+928|V|Give terror victims' families a say in court
+929|W|Young people without family support
+930|E|Ban live animal shipments for slaughter
+931|E|Ban live sheep shipments by sea
+932|E|Legal status of animals
+933|E|Tighter supervision of animal testing
+934|O|End winter time
+935|D|Daycare places and subsidies
+936|S|Daycare places for reservists' children
+937|V|Share data to identify the dead and missing
+938|H|Encourage donated medicines
+939|W|Improve food security
+940|M|Make food and pharmacy competition rules permanent
+941|S|Longer tuition support for discharged soldiers
+942|L|Count daycare work as preferred work
+943|S|Study grants for combat support soldiers
+944|S|Rent help for lone soldiers
+945|S|Discharged soldiers: how long benefits last
+946|F|Women on the Citizens' Fund council
+947|O|Fund for amateur football clubs
+948|E|Compensation fund for farm crime
+949|B|Turn the Jewish National Fund into a state company
+950|R|Licences for religious events and ceremonies
+951|L|Fines for building contractors
+952|S|National security coordinators in communities
+953|S|Military security coordinators
+954|A|Develop the Golan Heights
+955|T|Public transport authorities
+956|A|Extend the Antiquities Authority to the West Bank
+957|S|Land priority for reservists in outlying areas
+958|S|Land in the Negev and Galilee for discharged soldiers
+959|L|Ban job discrimination over financial status
+960|F|Ban job discrimination over gender identity
+961|H|Protect cancer patients during treatment and recovery
+962|W|Training for disability employment officers
+963|W|Certificates for people with visual disabilities
+964|T|Accessible intercity buses
+965|W|Report how large employers meet disability targets
+966|W|Skip the queue for people with disabilities
+967|F|Equal rights for the Druze community
+968|F|Equality for Druze and Circassian towns
+969|C|Change the default on parole
+970|W|Accessible emergency messages on TV
+971|F|Women speakers at publicly funded conferences
+972|W|Include toddlers with special needs in daycare
+973|C|Hearings for senior appointments and judges
+974|V|Fertility preservation for soldiers' widows
+975|F|Use of a deceased man's sperm
+976|R|Rabbinical courts: jurisdiction by consent
+977|H|Status of mental health rehabilitation guides
+978|V|Rebuild the Tnufa region near Gaza
+979|B|Rebuild and develop Kiryat Shmona
+980|P|Rehabilitation and legal aid for sex crime victims
+981|M|Notice when a direct debit is refused
+982|M|Ease account restrictions for bounced cheques
+983|M|Separate personal and business accounts
+984|M|Minimum sum before an account is restricted
+985|S|Regulate the draft status of yeshiva students
+986|S|Freeze arrests of yeshiva students
+987|S|Equal army roles for women and men
+988|S|Pause draft arrests during the transition period
+989|S|Beard exemption for soldiers
+990|C|Stop political use of the Shin Bet at election time
+991|C|Regular lie detector tests for law enforcement staff
+992|R|Count advanced Torah study for state jobs
+993|S|State jobs: preference for people who served
+994|S|State jobs: representation for fighters
+995|C|Appointing ministry legal advisers
+996|S|State jobs: preference for people who served
+997|C|State jobs: relevant degrees
+998|C|Minister's powers over civil service discipline
+999|S|Lower tax on reserve pay
+1000|S|Lone reservists
+1001|C|Cooling-off period for judges
+1002|L|Open new job centres
+1003|L|Job seekers' access to public transport
+1004|S|Outstanding reservists and job services
+1005|R|Committee approval for religious services rules
+1006|R|Term length for city rabbis
+1007|W|Welfare funding for poorer councils
+1008|W|Limit social workers' caseloads
+1009|M|Fairer compensation for cancelled flights
+1010|L|Raise the minimum wage and link it to productivity
+1011|L|Minimum wage: civil claims and private complaints
+1012|L|Minimum wage for under-18s
+1013|L|Equal pay for people with disabilities
+1014|S|Minimum wage for conscripts
+1015|O|Cut sports funding over foreign donors linked to terror
+1016|D|Cut funding to schools that discriminate in admissions
+1017|D|Cut funding to schools teaching the Palestinian curriculum
+1018|E|Coastal planning review
+1019|E|Ban disposable products on beaches
+1020|D|Volunteer year before army service
+1021|L|Limit medical interns' hours
+1022|L|Eight-hour break between working days
+1023|L|Pay for weekly rest hours
+1024|E|Limit water companies' collection powers
+1025|E|Exceptions committees at water companies
+1026|V|Economic support for hostages' families
+1027|D|Support staff in schools
+1028|S|More leave and job protection for reservists' partners
+1029|H|Baby health clinics
+1030|E|Repeal the milk planning law
+1031|W|Food security for babies
+1032|D|Extra budget for remote education authorities
+1033|F|Egg donation between female partners
+1034|F|Sperm donation
+1035|M|Compensation for natural disaster damage
+1036|V|Full disability status for freed hostages
+1037|V|Full disability status for freed hostages
+1038|V|More support for freed hostages
+1039|E|Repeal the law on oil pipelines
