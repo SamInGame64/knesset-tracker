@@ -1,1 +1,170 @@
-[]
+[
+ {
+  "d": "2027-01-01",
+  "k": "Government",
+  "h": "Prices and taxes go up for the new year",
+  "mk": [],
+  "mn": [],
+  "tp": [
+   "money"
+  ],
+  "src": [
+   [
+    "Times of Israel",
+    "https://www.timesofisrael.com/wave-of-price-rises-and-tax-hikes-takes-effect-driving-costs-for-israelis-in-2027/"
+   ]
+  ],
+  "b": [
+   "From 1 January, water tariffs rise by an average of 5.8%, electricity by about 2.17% and municipal property tax by 3.05%. Petrol is up 2.1%, to 7.77 shekels a litre.",
+   "Income tax brackets and credits are frozen rather than adjusted for inflation, so many employees will pay more."
+  ],
+  "why": "It lands as the government starts work on its first budget."
+ },
+ {
+  "d": "2027-01-01",
+  "k": "Government",
+  "h": "Finance Ministry sets out its economic plan for 2027 and 2028",
+  "mk": [
+   "Liran Avisar Ben-Horin"
+  ],
+  "mn": [
+   "finance"
+  ],
+  "tp": [
+   "money"
+  ],
+  "src": [
+   [
+    "Jerusalem Post",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GcndmckZFYWlYOFNLcW9IeGNuaEJNZ21aakZ3LWZPSl84aE94QWFOeGNSRVN4Ul84ZjJGekxnZDJwVlZtYUhjOFFmODM0UDVITDE0WVh6MW9MSmxM?oc=5"
+   ]
+  ]
+ },
+ {
+  "d": "2027-01-01",
+  "k": "Law",
+  "h": "Tzvika Mor files a bill to limit what Israel gives up in hostage deals",
+  "mk": [
+   "Tzvika Mor"
+  ],
+  "mn": [],
+  "tp": [
+   "security"
+  ],
+  "src": [
+   [
+    "Israel National News",
+    "https://www.israelnationalnews.com/news/440172"
+   ]
+  ],
+  "b": [
+   "The bill would generally allow one prisoner to be freed for each living hostage, or up to five for wartime abductions. No living prisoner could be traded for a body, and prisoners convicted of murder could not be freed.",
+   "It is a private member's bill at an early stage. Mor, whose son was held hostage in Gaza, argues that fixed limits would make kidnapping less useful."
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "k": "Debate",
+  "h": "Opposition pulls out of Knesset trips abroad over speaking limits",
+  "mk": [
+   "Ofir Katz",
+   "Matan Kahana",
+   "Yaya Fink"
+  ],
+  "mn": [],
+  "tp": [
+   "oct7"
+  ],
+  "src": [
+   [
+    "Jerusalem Post",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920001"
+   ]
+  ],
+  "b": [
+   "Likud's Ofir Katz told the speaker that opposition MKs will stay off delegations while bereaved families and trauma victims face new time limits in committee meetings.",
+   "Speaker Matan Kahana says the Knesset will keep hearing them, but committees also need to work. Yaya Fink, who set the limit in his committee, says it allows a more respectful discussion."
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "k": "Government",
+  "h": "Police seek approval for 132 incitement investigations linked to the protests",
+  "mk": [],
+  "mn": [
+   "police"
+  ],
+  "tp": [
+   "protest",
+   "arab"
+  ],
+  "src": [
+   [
+    "Haaretz",
+    "https://www.haaretz.com/israel-news/israel-crime/2026-12-31/ty-article/.premium/police-to-probe-132-incitement-cases-over-right-wing-protests-attacks-on-arabs/000001a2-c7e5-d9fc-adba-effff09d0000"
+   ]
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "k": "Government",
+  "h": "Eisenkot promises a new national security doctrine within 140 days",
+  "mk": [
+   "Gadi Eisenkot"
+  ],
+  "mn": [
+   "pmo"
+  ],
+  "tp": [
+   "security"
+  ],
+  "src": [
+   [
+    "JNS",
+    "https://www.jns.org/news/israel-news/eisenkot-to-present-new-national-security-doctrine-within-140-days"
+   ]
+  ],
+  "b": [
+   "The prime minister said a large part of it will deal with security inside Israel. He said three of the country's four security principles failed on 7 October 2023, and that the war is not over."
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "k": "Government",
+  "h": "More than 500 ultra-Orthodox men joined the army in two days, Liberman says",
+  "mk": [
+   "Avigdor Liberman"
+  ],
+  "mn": [
+   "defense"
+  ],
+  "tp": [
+   "draft"
+  ],
+  "src": [
+   [
+    "Times of Israel",
+    "https://www.timesofisrael.com/liveblog-december-31-2026/"
+   ]
+  ]
+ },
+ {
+  "d": "2026-12-31",
+  "k": "Government",
+  "h": "Trump envoy Jared Kushner is expected next week for talks on Gaza",
+  "mk": [],
+  "mn": [
+   "pmo",
+   "defense"
+  ],
+  "tp": [
+   "security"
+  ],
+  "src": [
+   [
+    "JFeed",
+    "https://www.jfeed.com/news-israel/jared-kushner-israel-hamas-disarmament-talks"
+   ]
+  ]
+ }
+]
