@@ -38,8 +38,8 @@
   "state": "progress",
   "src": [
    [
-    "Polimeter comparison (Hebrew)",
-    "https://polimeter.co.il/compare"
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
    ],
    [
     "Yisrael Beytenu platform (Hebrew)",
@@ -102,7 +102,7 @@
    "Yashar",
    "The Democrats"
   ],
-  "text": "Yashar promised laws guaranteeing judicial independence. The Democrats promised to repeal the previous government's judicial changes.",
+  "text": "Yashar promised laws guaranteeing judicial independence. The Democrats promised to repeal the judicial overhaul laws.",
   "votes": {
    "46857": "for",
    "46914": "for"
@@ -113,6 +113,10 @@
    [
     "Polimeter comparison (Hebrew)",
     "https://polimeter.co.il/compare"
+   ],
+   [
+    "Polimeter: courts (Hebrew)",
+    "https://polimeter.co.il/compare/judiciary"
    ]
   ]
  },
@@ -123,37 +127,20 @@
    "Yisrael Beytenu"
   ],
   "person": 427,
-  "text": "In August, party leader Avigdor Liberman said: “I will not enter a minority government.”",
+  "text": "In August, party leader Avigdor Liberman said: “I will not enter a minority government.” In October they ruled out even a temporary one.",
   "votes": {
    "46858": "against"
   },
-  "now": "Broken. Liberman is now defense minister in one.",
+  "now": "Broken. Liberman is now defense minister in a government whose parties hold fewer than 61 seats. It was approved 58–50 with outside votes from Ra'am.",
   "state": "broken",
   "src": [
    [
     "Ynetnews",
     "https://www.ynetnews.com/article/h1on6ke1qg"
-   ]
-  ]
- },
- {
-  "id": "raam",
-  "title": "Keep Ra'am out of the government",
-  "by": [
-   "Yashar"
-  ],
-  "person": 30836,
-  "text": "Gadi Eisenkot set conditions for partners that excluded Ra'am.",
-  "disputed": true,
-  "votes": {
-   "46858": "against"
-  },
-  "now": "Disputed. Ra'am has no ministers, but its 8 votes were essential to the 58–50 approval of the government.",
-  "state": "doubt",
-  "src": [
+   ],
    [
-    "Ynetnews",
-    "https://www.ynetnews.com/article/h1on6ke1qg"
+    "Times of Israel",
+    "https://www.timesofisrael.com/liveblog_entry/liberman-rejects-unity-government-with-netanyahu-vows-coalition-of-zionist-parties-only/"
    ]
   ]
  },
@@ -164,16 +151,20 @@
    "Together"
   ],
   "person": 23511,
-  "text": "List leader Naftali Bennett said in April he would not rely on Arab parties. In December he refused to back a government that did.",
+  "text": "In April, list leader Naftali Bennett said a government under them would not rely on Arab parties.",
   "votes": {
    "46858": "against"
   },
-  "now": "Bennett kept it. The other 11 MKs on his list voted for the government and split from him over it.",
+  "now": "Disputed. In December Bennett refused to back a government relying on the Joint List, and voted against it. The other 11 MKs on the list voted for it, and the list split up. It passed with Ra'am's votes while the Joint List abstained.",
   "state": "doubt",
   "src": [
    [
-    "Wikipedia: Together",
-    "https://en.wikipedia.org/wiki/Together_(Israel)"
+    "Ynet (Hebrew)",
+    "https://www.ynet.co.il/news/article/bjev03jpwl"
+   ],
+   [
+    "Times of Israel",
+    "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/"
    ]
   ]
  },
@@ -184,19 +175,24 @@
    "Likud"
   ],
   "disputed": true,
-  "text": "Netanyahu promised a framework to enlist 23,000 over three years, with personal penalties for those who don't.",
+  "text": "In January 2026 Netanyahu promoted a plan to enlist 23,000 over three years. Netanyahu later said those who don't study Torah would enlist or go to prison.",
   "votes": {
    "46755": "against",
    "46756": "against"
   },
-  "now": "Disputed. Likud voted to freeze arrests of yeshiva students. It could argue that a freeze buys time for a draft law, while critics say it removes the penalties it promised.",
+  "now": "Disputed. Likud voted to freeze arrests of yeshiva students. It could argue that a freeze buys time for a draft law, while critics say it removes the pressure to enlist.",
   "state": "doubt",
   "src": [
+   [
+    "Draft positions compared (Hebrew)",
+    "https://polimeter.co.il/compare/draft"
+   ],
    [
     "Polimeter: Likud (Hebrew)",
     "https://polimeter.co.il/parties/likud"
    ]
-  ]
+  ],
+  "person": 965
  },
  {
   "id": "haredi",
@@ -204,7 +200,7 @@
   "by": [
    "Yisrael Beytenu"
   ],
-  "text": "In September, party leader Avigdor Liberman ruled out having Arab or ultra-Orthodox parties in a government.",
+  "text": "In October, party leader Avigdor Liberman promised a coalition “without Shas and without United Torah Judaism”.",
   "votes": {
    "46858": "against"
   },
@@ -212,8 +208,8 @@
   "state": "broken",
   "src": [
    [
-    "Wikipedia: campaign",
-    "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election_campaign"
+    "Times of Israel",
+    "https://www.timesofisrael.com/liveblog_entry/liberman-rejects-unity-government-with-netanyahu-vows-coalition-of-zionist-parties-only/"
    ]
   ],
   "person": 427
@@ -283,7 +279,7 @@
    "Shas",
    "United Torah Judaism"
   ],
-  "text": "Shas said in May it wouldn't enter a coalition until the status of Torah students was settled. UTJ's leader said his party needed a draft law first.",
+  "text": "In October, UTJ chair Ya'akov Asher said the party would not enter a government that doesn't actually pass a draft law. Shas said in May it wouldn't join until the status of Torah students was settled.",
   "votes": {
    "46858": "against"
   },
@@ -291,15 +287,16 @@
   "state": "doubt",
   "src": [
    [
-    "Polimeter: Shas (Hebrew)",
-    "https://polimeter.co.il/parties/shas"
+    "Times of Israel",
+    "https://www.timesofisrael.com/deri-says-like-utj-shas-wont-join-next-government-without-a-draft-exemption-law/"
    ],
    [
-    "Wikipedia: campaign",
-    "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election_campaign"
+    "Polimeter: Shas (Hebrew)",
+    "https://polimeter.co.il/parties/shas"
    ]
   ],
-  "disputed": true
+  "disputed": true,
+  "person": 23641
  },
  {
   "id": "noeisen",
@@ -364,7 +361,7 @@
   "by": [
    "Likud"
   ],
-  "text": "In June, then justice minister Yariv Levin said any court interference with the change would be void.",
+  "text": "In June, then justice minister Yariv Levin proposed a Knesset resolution calling any court interference with the change void.",
   "votes": {
    "46856": "against"
   },
@@ -374,6 +371,10 @@
    [
     "Polimeter comparison (Hebrew)",
     "https://polimeter.co.il/compare"
+   ],
+   [
+    "Polimeter: courts (Hebrew)",
+    "https://polimeter.co.il/compare/judiciary"
    ]
   ]
  },
@@ -396,8 +397,8 @@
     "https://polimeter.co.il/parties/otzma-yehudit"
    ],
    [
-    "Polimeter: Religious Zionism (Hebrew)",
-    "https://polimeter.co.il/parties/religious-zionism"
+    "Polimeter: clean government (Hebrew)",
+    "https://polimeter.co.il/compare/governance"
    ]
   ]
  },
@@ -407,7 +408,7 @@
   "by": [
    "Religious Zionist Party"
   ],
-  "text": "The party's September legal plan would postpone some cases until a leader's term ends.",
+  "text": "The party's September legal plan would postpone cases over certain offences until a leader's term ends.",
   "votes": {
    "46750": "against"
   },

@@ -158,7 +158,7 @@ SL={s['Id']:s for s in J('data/seclaw.json')};G=[]
 for k,ids,t in GE:
     s={SL[i]['StatusName'] for i in ids};assert len(s)==1;x=SL[ids[0]]
     G.append(dict(mn=k,t=t,st={'הושלם טיפול':'done','לדיון בוועדה':'com','הונח על שולחן הוועדה':'tab'}[s.pop()],com=x['CommitteeID'],d=(x.get('CommitteeApprovalDate') or '')[:10]))
-PROM=dict(pmo=['inquiry','raam'],defense=['draft'],justice=['courts','agbind','term','indict','policeind'])
+PROM=dict(pmo=['inquiry'],defense=['draft'],justice=['courts','agbind','term','indict','policeind'])
 AH=dict(transport=['public transport prices','bus drivers'],education=['daycare','teachers','Early childhood'],labor=['October 7','insurance rule','toddlers'],comms=['telecoms'],police=['protest','Police','arrests'],justice=['courts','Police investigations','evidence kits','unfit'],aliyah=['French Jews','Bnei Menashe','Russian speakers'],interior=['local councils'],defense=['soldiers','Closed session'],env=['Earthquake'],finance=['from the fund'],economy=['cyberattacks'])
 CR=J('data/photo_credits.json')
 json.dump(dict(min=[dict(id=m[0],n=m[2],what=m[3],com=m[4],prev=[[i,MK[i]['n'] if i in MK else PV] for i in m[5] for PV in [{30718:'Idit Silman',30717:'Ofir Sofer',4395:'Avi Dichter'}.get(i)]],now=m[6],min=mins[m[0]],dep=deps[m[0]],prom=PROM.get(m[0],[]),ah=AH.get(m[0],[])) for m in M],ppl=people,sub=sub,full=FULL,also={k:v for k,v in ALSO.items() if v},q=Q,reg=G,cr=CR),open('app/gov.json','w'),ensure_ascii=False,separators=(',',':'))

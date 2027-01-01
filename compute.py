@@ -105,8 +105,9 @@ for i,m in mk.items():
             if c is None:
                 if vid in m['miss']:pr.append([q['id'],vid,'missed'])
                 continue
+            if q.get('person') and q['person']!=i:continue   # a leader's own words are only held against that leader
             ok=(c=='f')==(want=='for') if c in 'fa' else None
-            st='kept' if ok else 'missed' if ok is None else 'disputed' if q.get('disputed') or (q.get('person') and q['person']!=i) else 'broken'
+            st='kept' if ok else 'missed' if ok is None else 'broken' if q.get('person')==i and not q.get('disputed') else 'disputed'
             if q['id']=='likuddraft' and st=='kept':continue
             pr.append([q['id'],vid,st])
     M.append(dict(id=i,n=person[i][0],he=person[i][1],p=pt,side=SIDE.get(i,'opp' if pt in OPP else 'out' if pt in OUT else 'gov'),cur=cur,since=s[0][0],was=was if s[0][0]<SPLIT else None,bills=[LEAD[i],SIG[i]],img=PACK.get(i,0),until=None if cur else s[-1][1],jobs=jobs[i],

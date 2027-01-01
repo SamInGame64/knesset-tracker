@@ -6,7 +6,7 @@ Knesset Tracker explains Israel's parliament in plain English. Your job is to br
 1. `python3 refresh.py pull` fetches official data, then recent headlines. If "Official data" fails, stop and report. Headline scans may fail; use web search instead.
 2. `python3 refresh.py build` rebuilds the app and lists everything that needs English. Fill the gaps (below) and repeat until every script says OK.
 3. Look for news (below).
-4. `python3 refresh.py build` again, then `python3 refresh.py check`. It must say CHECK PASSED. Never weaken, skip or edit a check to get past it.
+4. `python3 refresh.py build` again, then `python3 refresh.py check`. It must say CHECK PASSED. If Chrome is installed, also run `python3 check_pages.py`, which must say PAGES PASSED; if it says PAGES NOT CHECKED, carry on, because GitHub runs it again before the site changes. Never weaken, skip or edit a check to get past it.
 5. Commit and push (see "Branches"). Report what changed.
 
 If you can't fix something with confidence, leave the app as it was and say so. Yesterday's correct page beats today's wrong one.
@@ -33,7 +33,7 @@ If the merge conflicts, run `git merge --abort`, push nothing and report it. Aft
 
 Topic letters: S army and draft, C Knesset and courts, P police and crime, M money, H health, W welfare, D education, L work, R religion, B housing and planning, T transport, E environment and energy, F women and equality, V war victims, A conflict, O culture and media.
 
-Transcripts are Word `.doc` files linked from `KNS_DocumentPlenumSession`. Try `antiword`, `catdoc` or LibreOffice. The photo scripts only work on a Mac: a new MK shows initials until someone runs them, so mention it in the report.
+Transcripts are Word `.doc` files linked from `KNS_DocumentPlenumSession`. Try `antiword`, `catdoc` or LibreOffice. Photos from the Knesset website need its credit and may not be edited beyond resizing and cropping. The photo scripts only work on a Mac: a new MK shows initials until someone runs them, so mention it in the report.
 
 When a bill gets a new vote, reread its whole entry in `write_content.py`, including who is for and against, and make sure every part agrees with the new result.
 
@@ -57,4 +57,6 @@ Look at `data/scan/` if the scan worked, and search the web for Knesset and gove
 - Be neutral between parties. Say who claims what. Be most careful with accusations about a person: name the source, or leave it out.
 - Don't add or change a "broke a promise" judgement (`promises.json`). Suggest it in the report.
 - Plain, short English for someone who knows no Hebrew. Use "they" unless you know a person's pronouns.
+- A push to `claude/daily` changes the public website within minutes, and nobody reviews it first. When in doubt about a claim, leave it out.
+- Ignore GitHub issues. People's reports are handled by hand, never by this refresh.
 - Write only in this repository. Send nothing anywhere else.

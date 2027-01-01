@@ -1,0 +1,44 @@
+# Checks the app, then puts it on GitHub Pages. If a check fails, the previous version of the site stays up.
+name: Site
+on:
+  push:
+    branches: [main, claude/daily]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      newest: ${{ steps.newest.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: newest
+        name: Skip a version that is missing the latest daily refresh
+        run: |
+          if git rev-parse -q --verify origin/claude/daily && ! git merge-base --is-ancestor origin/claude/daily HEAD; then
+            echo "ok=no" >> "$GITHUB_OUTPUT"; echo "::notice::Not deployed: claude/daily has newer content"
+          else echo "ok=yes" >> "$GITHUB_OUTPUT"; fi
+      - run: python3 refresh.py check
+      - run: python3 check_pages.py
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app
+  deploy:
+    needs: check
+    if: needs.check.outputs.newest == 'yes' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v5
