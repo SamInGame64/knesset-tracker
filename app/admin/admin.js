@@ -30,15 +30,20 @@ async function health(){
 
 // ---------- visitors
 const isVisit=h=>h.event&&h.path.replace(/^\//,'')=='visit';
-let last=0;const gc=async(p,q)=>{const w=last+300-Date.now();last=Math.max(Date.now(),last+300);if(w>0)await new Promise(r=>setTimeout(r,w));const u=new URLSearchParams(q);return get(`https://${COUNTER}.goatcounter.com/api/v0/${p}?${u}`,{headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'}})};
-async function load(n){
+// GoatCounter allows 4 requests a second, and a refusal looks like a lost connection, so go slowly and try again
+let last=0;const nap=ms=>new Promise(r=>setTimeout(r,ms)),old=me=>{if(me&&me!=turn)throw Error('replaced by a newer request')};
+const gc=async(p,q,me)=>{for(let i=0;;i++){old(me);const at=Math.max(Date.now(),last+450);last=at;await nap(at-Date.now());old(me);
+ try{return await get(`https://${COUNTER}.goatcounter.com/api/v0/${p}?${new URLSearchParams(q)}`,{headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'}})}
+ catch(x){if(i>2||x.status&&x.status!=429)throw x;last=Date.now()+900*(i+1)}}};
+const SZ={phone:'Phones',largephone:'Large phones',tablet:'Tablets',desktop:'Computers',desktophd:'Computers with large screens',unknown:'Unknown'};
+async function load(n,me){const gc2=(p,q)=>gc(p,q,me);
  const t=il(),from=add(t,1-n),prev=add(t,1-2*n),s=d=>d+'T00:00:00Z',end=s(add(t,1)),q={start:s(from),end};
- const top=await gc('stats/hits',{...q,limit:100}),v=top.hits.find(isVisit),tot=await gc('stats/total',q),blank={stats:[]};
- const ids=v&&{include_paths:v.path_id},long=v?await gc('stats/hits',{start:s(prev),end,limit:1,...ids}):{hits:[]};
+ const top=await gc2('stats/hits',{...q,limit:100}),v=top.hits.find(isVisit),tot=await gc2('stats/total',q),blank={stats:[]};
+ const ids=v&&{include_paths:v.path_id},long=v?await gc2('stats/hits',{start:s(prev),end,limit:1,...ids}):{hits:[]};
  const by={};for(const d of(long.hits[0]||blank).stats)by[d.day]=d.daily;
  const days=[...Array(n)].map((_,i)=>[add(from,i),by[add(from,i)]||0]),before=[...Array(n)].reduce((a,_,i)=>a+(by[add(prev,i)]||0),0);
- const [refs,loc,size]=[v?await gc('stats/toprefs',{...q,...ids,limit:8}):blank,v?await gc('stats/locations',{...q,...ids,limit:8}):blank,v?await gc('stats/sizes',{...q,...ids}):blank];
- const pair=(x,none)=>x.stats.filter(r=>r.count).map(r=>[r.name||none,r.count]);
+ const [refs,loc,size]=[v?await gc2('stats/toprefs',{...q,...ids,limit:8}):blank,v?await gc2('stats/locations',{...q,...ids,limit:8}):blank,v?await gc2('stats/sizes',{...q,...ids}):blank];
+ const pair=(x,none)=>x.stats.filter(r=>r.count).map(r=>[r.name||SZ[r.id]||none,r.count]);
  return{days,before,pages:tot.total-tot.total_events,top:top.hits.filter(h=>!h.event).slice(0,10).map(h=>[h.title||h.path,h.count,h.path.replace(/^\//,'#')]),
   acts:['search','follow','report'].map(k=>{const h=top.hits.find(h=>h.event&&h.path.replace(/^\//,'')==k);return[{search:'Used search',follow:'Followed an MK',report:'Opened the mistake form'}[k],h?h.count:0]}),refs:pair(refs,'Typed the address or opened a private link'),loc:pair(loc,'Unknown'),size:pair(size,'Unknown')}}
 function pretend(n){const t=il(),f=i=>Math.round((14+i*.5)*(1+.35*Math.sin(i*1.7))),days=[...Array(n)].map((_,i)=>[add(t,i+1-n),f(i+90-n)]),sum=days.reduce((a,d)=>a+d[1],0),p=x=>Math.round(sum*x);
@@ -61,7 +66,7 @@ let turn=0;
 async function visitors(){const me=++turn;
  if(!sample&&(!COUNTER||!key)){setup();return}
  $('range').hidden=false;$('range').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n==range));$('data').setAttribute('aria-busy','true');
- try{const d=sample?pretend(range):await load(range);if(me!=turn)return;draw(d);if(!sample){counted=d.days.slice(-3).some(x=>x[1]);health();
+ try{const d=sample?pretend(range):await load(range,me);if(me!=turn)return;draw(d);if(!sample){counted=d.days.slice(-3).some(x=>x[1]);health();
    const c=el('input',{type:'checkbox',id:'own',on:{change:x=>st.set('skipgc',x.target.checked?'t':null)}});c.checked=st.get('skipgc')=='t';
    $('data').append(el('label',{class:'opt'},c,'Don’t count my own visits from this browser'),el('p',{},el('button',{type:'button',class:'more',on:{click(){st.set('kt-key',null);key=null;counted=null;visitors();health()}}},'Forget my key on this device')))}}
  catch(x){if(me!=turn)return;if(x.status==401||x.status==403){key=null;st.set('kt-key',null);setup(why(x))}else $('data').replaceChildren(el('p',{class:'err',role:'alert'},why(x)),el('button',{type:'button',on:{click:visitors}},'Try again'))}
