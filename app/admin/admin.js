@@ -72,7 +72,13 @@ async function visitors(){const me=++turn;
  catch(x){if(me!=turn)return;if(x.status==401||x.status==403){key=null;st.set('kt-key',null);setup(why(x))}else $('data').replaceChildren(el('p',{class:'err',role:'alert'},why(x)),el('button',{type:'button',on:{click:visitors}},'Try again'))}
  if(me==turn)$('data').removeAttribute('aria-busy')}
 
-$('a').replaceChildren(el('h1',{id:'head'},'Checking…'),el('ul',{class:'checks',id:'checks'}),el('h2',{},'Visitors'),sample?el('p',{class:'sample'},'These visitor numbers are made up, to show how the page will look. ',el('a',{class:'l',href:'./'},'Go back to the real ones')):'',
+// A light lock for anyone who stumbles on this page. Only a salted hash is stored here. Visitor numbers are protected separately, by the GoatCounter key.
+const SALT='35197bfbee489037df754792872d0988',LOCK='176ebaf16ff27b00362375c56a6192566dd8debe8ac5eb8ca4b7fff996ccc0a0',hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const scramble=async w=>hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:Uint8Array.from(SALT.match(/../g),x=>parseInt(x,16)),iterations:600000},await crypto.subtle.importKey('raw',new TextEncoder().encode(w),'PBKDF2',false,['deriveBits']),256));
+function open(){$('a').replaceChildren(el('h1',{id:'head'},'Checking…'),el('ul',{class:'checks',id:'checks'}),el('h2',{},'Visitors'),sample?el('p',{class:'sample'},'These visitor numbers are made up, to show how the page will look. ',el('a',{class:'l',href:'./'},'Go back to the real ones')):'',
  el('div',{class:'bar',id:'range',hidden:true},[7,30,90].map(n=>el('button',{type:'button','data-n':n,on:{click(){range=n;st.set('kt-range',n);visitors()}}},`${n} days`))),el('div',{id:'data'}));
-health();visitors();
+health();visitors()}
+function lock(){const i=el('input',{type:'password',id:'pw',autocomplete:'current-password'}),er=el('p',{class:'err',role:'alert'}),b=el('button',{type:'button'},'Open'),go=async()=>{if(!i.value||b.disabled)return;b.disabled=true;er.textContent='';const h=await scramble(i.value.trim());b.disabled=false;if(h==LOCK){st.set('kt-open',h);open()}else{er.textContent='That’s not the right password.';i.select()}};
+ b.addEventListener('click',go);i.addEventListener('keydown',x=>{if(x.key=='Enter')go()});$('a').replaceChildren(el('h1',{},'Admin'),el('div',{class:'setup'},el('label',{for:'pw'},'Password'),i,b,er));i.focus()}
+st.get('kt-open')==LOCK?open():lock();
 }
