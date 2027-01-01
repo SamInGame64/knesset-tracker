@@ -40,6 +40,8 @@ def check():
     ck(len(B['titles'])==len(G['sub']),'ministry sorting is out of step with the bills')
     for v in T['votes']:ck(0<=v['f']+v['a']+v['n']+v['p']<=120,f"vote {v['id']} has too many voters")
     for x in C['feed']:
+        ck(not x.get('s') or x.get('t') or x['mk'],f"short item names nobody and would break its page: {x['h']}")
+        ck(set(x['tp'])<=set(C['topics']) and set(x.get('mn') or [])<={k['id'] for k in G['min']},f"unknown topic or ministry: {x['h']}")
         ck(set(x['mk'])<=ids,f"unknown person in: {x['h']}");ck(x['src'] and all(u.startswith('http') for _,u in x['src']),f"no source: {x['h']}");ck(x['d']<=C['updated'],f"future news: {x['h']}")
     heb=re.compile('[\u0590-\u05ff]')
     def walk(o,p=''):   # Hebrew may only appear in the original titles and in credits

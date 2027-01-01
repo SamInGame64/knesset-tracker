@@ -26,6 +26,8 @@ Topic letters: S army and draft, C Knesset and courts, P police and crime, M mon
 
 Transcripts are Word `.doc` files linked from `KNS_DocumentPlenumSession`. Try `antiword`, `catdoc` or LibreOffice. The photo scripts only work on a Mac: a new MK shows initials until someone runs them, so mention it in the report.
 
+When a bill gets a new vote, reread its whole entry in `write_content.py`, including who is for and against, and make sure every part agrees with the new result.
+
 Also read the text that goes stale: each ministry's "right now" line in `write_gov.py`, each committee's last column in `write_content.py`, and `nxt` on the bills that moved. Update only what a source shows has changed.
 
 ## News: `content/news.json`
@@ -36,7 +38,7 @@ Look at `data/scan/` if the scan worked, and search the web for Knesset and gove
      "src": [["Outlet", "https://..."]]}
 
 - `k`: Debate, Vote, Law, People, Government or Online. Topics: draft, arab, oct7, courts, protest, unity, likud, security, gov, seats, religion, media, money.
-- Leave out `b` for a short item. You may write a short item from a headline alone. Write a longer one only after reading the report.
+- Leave out `b` for a short item. Its headline must make sense on its own. You may write a short item from a headline alone. Write a longer one only after reading the report.
 - Pick what someone following Israeli politics would want to know: about 5 to 12 items a day. Don't repeat a story already there unless something new happened.
 
 ## Rules

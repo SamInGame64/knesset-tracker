@@ -89,7 +89,7 @@ for x in J('content/news.json'):
     if e:bad.append(x['h'][:60]+': '+', '.join(e));continue
     old.add(x['h']);b=x.get('b',[])
     y=dict(d=x['d'],k=x['k'] if b else 'In brief',h=x['h'],b=b,why=x.get('why'),mk=[ID[n] for n in x.get('mk',[])],bill=x.get('bill'),com=x.get('com'),vote=x.get('vote'),src=x['src'],clip=False,tp=x.get('tp',[]),g=1)
-    if not b:y['s']=1
+    if not b:y['s']=1;y['t']=1   # t: a full headline, shown as it is and not as "Name: ..."
     if x.get('mn'):y['mn']=x['mn']
     C['feed'].append(y)
 if bad:sys.exit('Fix content/news.json:\n'+'\n'.join(bad))
