@@ -5,18 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Knesset Tracker</title>
 <meta name="description" content="An unofficial English guide to Israel's parliament: MKs, votes, bills, ministries and news.">
-<meta name="claude:search" content="An English-language tracker for Israel's parliament. Pick any MK from a chamber of 120 faces or a filterable list and open their voting record, news, bills, allies and committees. See who runs each of the 24 ministries, including ministers with no seat in the Knesset, with their bills, news and questions from MKs. Follow a single newsfeed of debates, votes and what's coming up, gather news on anything you star in a Following window, and see where every submitted bill stands and which are stuck in committee. White, clean, portrait-led look. Also known as a parliament or MK tracker.">
+<meta name="claude:search" content="An English-language tracker for Israel's parliament. Pick any MK from a chamber of 120 faces or a filterable list and open their voting record, news, bills, allies and committees. See who runs each of the 24 ministries, including ministers with no seat in the Knesset, with their bills, news and questions from MKs. Follow a single newsfeed of debates, votes and what's coming up, gather news on anything you star in a Following window, and see where every submitted bill stands and which are stuck in committee. White, clean, portrait-led look, with an optional night mode. Also known as a parliament or MK tracker.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="app.css?4">
+<link rel="stylesheet" href="app.css?5">
+<script>try{if(localStorage.getItem('night')=='1')document.documentElement.classList.add('night')}catch{}</script>
 </head>
 <body>
 <header><div>
 <a class="brand" href="#mks">Knesset Tracker</a>
 <nav aria-label="Main"><a href="#mks">MKs</a><a href="#government">Government</a><a href="#bills">Bills &amp; committees</a><a href="#news">Newsfeed</a></nav>
 <div class="find"><input id="gq" type="search" placeholder="Search" aria-label="Search MKs, ministers, ministries, bills, committees and topics" autocomplete="off"><div id="hits" hidden></div></div>
+<button id="moon" type="button" aria-pressed="false" aria-label="Night mode" title="Night mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mo" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/><g class="su"><circle cx="12" cy="12" r="4.300"/><path d="M12 2.500v2.300M12 19.200v2.300M2.500 12h2.300M19.200 12h2.300M5.300 5.300l1.600 1.600M17.100 17.100l1.600 1.600M5.300 18.700l1.600-1.600M17.100 6.900l1.600-1.600"/></g></svg></button>
 </div></header>
 <main id="m"><h1>Loading the Knesset…</h1></main>
+<script>{const b=document.getElementById('moon'),h=document.documentElement,f=()=>{const n=h.classList.contains('night');b.setAttribute('aria-pressed',n);b.title=n?'Switch to day mode':'Switch to night mode'};f();b.onclick=()=>{const n=h.classList.toggle('night');try{localStorage.setItem('night',n?'1':'0')}catch{}f()}}</script>
 <script src="counter.js"></script>
-<script src="app.js?4"></script>
+<script src="app.js?5"></script>
 </body>
 </html>
