@@ -7,9 +7,18 @@ Knesset Tracker explains Israel's parliament in plain English. Your job is to br
 2. `python3 refresh.py build` rebuilds the app and lists everything that needs English. Fill the gaps (below) and repeat until every script says OK.
 3. Look for news (below).
 4. `python3 refresh.py build` again, then `python3 refresh.py check`. It must say CHECK PASSED. Never weaken, skip or edit a check to get past it.
-5. Commit and push. Report what changed.
+5. Commit and push (see "Branches"). Report what changed.
 
 If you can't fix something with confidence, leave the app as it was and say so. Yesterday's correct page beats today's wrong one.
+
+## Branches
+The daily refresh lives on `claude/daily`, which always holds the last good version. Before step 1:
+
+    git fetch origin '+refs/heads/*:refs/remotes/origin/*'
+    git checkout -B claude/daily origin/claude/daily   # first run only, if it doesn't exist: origin/main
+    git merge --no-edit origin/main                    # brings in fixes made by hand
+
+If the merge conflicts, run `git merge --abort`, push nothing and report it. After CHECK PASSED, commit and `git push origin claude/daily`. Never force-push, never push to `main`, never open a pull request. If nothing changed, don't commit.
 
 ## Where the English goes
 | The build says | Add it to | Format |
