@@ -6,8 +6,8 @@ T=J('app/tracker.json');NM=J('names.json')['mks'];B=J('app/bills.json');MK={m['i
 POS=J('data/gov_positions.json')
 # id, official id, name, what it runs, who checks it, who ran it before, right now
 M=[
-('pmo',1479,"Prime Minister's Office",'Sets the agenda for the whole government and oversees the Shin Bet and the Mossad.',[4289,4319],[965],"Gadi Eisenkot has promised a new national security plan within 140 days."),
-('defense',1490,'Defense','Runs the army and the defense industries. It also handles civil affairs in the West Bank and care for wounded veterans.',[4289,4291],[468],"Avigdor Liberman has given Hamas until mid-April to disarm. The coalition deal raises defense spending to 185 billion shekels a year, up from 143 billion in 2026."),
+('pmo',1479,"Prime Minister's Office",'Sets the agenda for the whole government and oversees the Shin Bet and the Mossad.',[4289,4319],[965],"Gadi Eisenkot has launched new strikes on Iran together with the US, and says the campaign may be long."),
+('defense',1490,'Defense','Runs the army and the defense industries. It also handles civil affairs in the West Bank and care for wounded veterans.',[4289,4291],[468],"Israel and the US are striking Iran again. Avigdor Liberman has given Hamas until mid-April to disarm. The coalition deal raises defense spending to 185 billion shekels a year, up from 143 billion in 2026."),
 ('foreign',1493,'Foreign Affairs','Runs the embassies and Israel’s relations with other countries.',[4289],[1027],"Yair Lapid has called the ambassador to the UAE home and is weighing whether to replace him."),
 ('finance',1487,'Finance','Writes the state budget and sets taxes. Every other ministry needs its approval to spend.',[4290],[30055],"Preparing a single budget for 2027 and 2028. If the Knesset doesn’t pass it by early May, the government falls."),
 ('justice',1491,'Justice','Runs the courts’ administration, state prosecutors and the legal side of government.',[4305],[12951],"Oded Forer is setting up two teams: one on completing a constitution, and one with 90 days to find ways to speed up the courts."),

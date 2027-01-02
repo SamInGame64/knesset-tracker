@@ -1,4 +1,188 @@
 [
+{
+ "d": "2027-01-02",
+ "k": "Government",
+ "h": "Israel and the US launch new joint strikes on Iran",
+ "mk": [
+  "Gadi Eisenkot",
+  "Avigdor Liberman",
+  "Benjamin Netanyahu"
+ ],
+ "mn": [
+  "pmo",
+  "defense"
+ ],
+ "tp": [
+  "security"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/eisenkot-operation-aims-at-inflicting-significant-long-term-damage-on-irans-accelerated-nuclear-and-military-efforts/"
+  ],
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/liveblog_entry/in-first-comment-on-strikes-liberman-says-iran-was-accelerating-nuclear-program-efforts-development-of-wmds"
+  ],
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/liveblog_entry/israeli-sources-joint-attack-on-iran-was-agreed-on-by-trump-and-eisenkot-at-mar-a-lago-iran-was-advancing-nuclear-and-other-weapons-programs/"
+  ],
+  [
+   "JNS",
+   "https://www.jns.org/news/israel-news/israeli-opposition-will-lend-full-support-to-strikes-on-iran-netanyahu-says"
+  ]
+ ],
+ "b": [
+  "Prime Minister Gadi Eisenkot said the operation, which began overnight, aims to do long-term damage to Iran's nuclear and military programmes, which he said Iran had recently sped up. “This may be a prolonged effort, but we are determined,” he said.",
+  "Defense Minister Avigdor Liberman said diplomacy had run its course and that the defence establishment had prepared for months.",
+  "Unnamed Israeli sources told the Times of Israel that Eisenkot and President Donald Trump agreed on the attack on 22 December, and that the security cabinet authorised Eisenkot and Liberman to carry it out.",
+  "On Wednesday, before the strikes, opposition leader Benjamin Netanyahu told the Knesset that the opposition would fully back such an operation."
+ ]
+},
+{
+ "d": "2027-01-02",
+ "k": "Government",
+ "h": "Iran fires missiles at Israel, and Israel closes its airspace",
+ "mk": [],
+ "mn": [
+  "defense"
+ ],
+ "tp": [
+  "security"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/liveblog_entry/iran-launches-another-salvo-of-missiles-at-israel/"
+  ]
+ ],
+ "b": [
+  "Iran fired dozens of missiles at Israel after the US and Israeli strikes. Early on Saturday the Times of Israel reported no direct injuries in Israel.",
+  "Israel closed its airspace to civilian flights, sent more troops to the Lebanon border and warned that Iran may target Israelis and Jews abroad."
+ ]
+},
+{
+ "d": "2027-01-01",
+ "k": "Law",
+ "h": "Justice minister is reportedly drafting a term limit that would apply to Netanyahu",
+ "mk": [
+  "Oded Forer",
+  "Benjamin Netanyahu"
+ ],
+ "mn": [
+  "justice"
+ ],
+ "tp": [
+  "gov"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/liveblog_entry/justice-minister-said-advancing-term-limit-law-for-pm-that-would-include-netanyahu/"
+  ]
+ ],
+ "b": [
+  "Oded Forer is preparing a law to limit prime ministers to eight years, the Times of Israel reported, citing the Walla news site. It would apply to the years Netanyahu has already served.",
+  "A term-limit bill passed its first Knesset vote on 25 November."
+ ],
+ "why": "It could stop Netanyahu, Israel's longest-serving prime minister, from returning to the job."
+},
+{
+ "d": "2027-01-01",
+ "k": "Debate",
+ "h": "Netanyahu calls supporters to a Saturday rally in Tel Aviv as police brace for unrest",
+ "mk": [
+  "Benjamin Netanyahu"
+ ],
+ "mn": [
+  "police"
+ ],
+ "tp": [
+  "protest"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/anti-government-demonstrators-block-roads-as-police-gird-for-fresh-unrest-saturday/"
+  ]
+ ],
+ "b": [
+  "Netanyahu, who wants the government removed because it relies on the Arab party Ra’am, called for a protest on Kaplan Street on Saturday night. He said he opposes violence and urged people not to raise a hand against police or anyone else.",
+  "Police planned to deploy about 2,000 officers. Recent protests have repeatedly turned into riots, including attacks on Arab citizens, police and journalists."
+ ]
+},
+{
+ "d": "2027-01-01",
+ "k": "Law",
+ "h": "State tells the High Court that using stun grenades on protesters is proportionate",
+ "mk": [
+  "Itamar Ben-Gvir",
+  "Moshe Feiglin"
+ ],
+ "mn": [
+  "police"
+ ],
+ "tp": [
+  "protest",
+  "courts"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/state-defends-use-of-stun-grenades-ahead-of-anti-government-rally-as-protests-turn-increasingly-violent/"
+  ],
+  [
+   "JNS",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS3huT0dMUWdhckhFdk1fbkV6b1c2TFFrV3pYOHdWb2EyWVd1WWtEd3UyblJXdkFwMnRHVVgyZ0ZMZFI5d2tEaGpEeXNuSXVaclFWWEo3aHVSWDIxM29VSHhEVWpmSlNGQ0MzUnoweUduVk54Z3dBUmdMMFAtVlZnRGVoUFU2SGZPZ19sNmJKYWI5dnVCM2hkdWszRFl1X243enAyRFdhQXNia1ZUakFN?oc=5"
+  ]
+ ],
+ "b": [
+  "The State Attorney’s Office was answering a petition by Itamar Ben-Gvir against police use of stun grenades at right-wing anti-government protests. It said officers had shown restraint.",
+  "Ben-Gvir called the response a “license to kill right-wing protesters”. Separately, Moshe Feiglin urged police to refuse orders to use the grenades."
+ ]
+},
+{
+ "d": "2027-01-01",
+ "k": "Government",
+ "h": "Israeli strikes reportedly kill 20 Palestinians in Gaza",
+ "mk": [],
+ "mn": [
+  "defense"
+ ],
+ "tp": [
+  "security"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/15-palestinians-said-killed-by-idf-strikes-in-gaza-including-at-least-two-children/"
+  ]
+ ],
+ "b": [
+  "The dead included seven members of one family, two of them children, the Times of Israel reported. It called this one of the deadliest days in Gaza in recent months.",
+  "The army said it killed at least five militants, including a Hamas sniper who took part in the 7 October attack. It said it was looking into reports that uninvolved people were harmed."
+ ]
+},
+{
+ "d": "2027-01-01",
+ "k": "People",
+ "h": "Former Mossad chief says a plan to topple Iran’s rulers could still work",
+ "mk": [],
+ "mn": [],
+ "tp": [
+  "security"
+ ],
+ "src": [
+  [
+   "Times of Israel",
+   "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-our-plan-to-topple-iran-regime-would-have-worked-if-implemented-as-intended/"
+  ]
+ ],
+ "b": [
+  "David Barnea told Channel 12 that the plan would have worked if carried out as intended. He said Trump blocked it a few days into last year’s war."
+ ]
+},
  {
   "d": "2027-01-01",
   "k": "Government",
